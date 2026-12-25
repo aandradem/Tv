@@ -2798,7 +2798,7 @@
 1	5	dub	21:7335,23:29386,27:29386,31:148692,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2854206.mp4,29:2393181,29:1928295
 1	6	dub	21:7336,23:29387,27:29387,31:148693,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2854207.mp4,29:2393182,29:1928296
 @O Estado de Leyla - O Jeito de Leyla - Leyla Hali
-1	1	dub	31:290712,31:290713
+1	1	dub	31:290714,31:290715
 1	1	leg	31:290712,31:290713
 @O Estrangulador de HillsideO Estrangulador de Hillside
 1	1	dub	23:252045,27:252045,31:216019,29:2052400
