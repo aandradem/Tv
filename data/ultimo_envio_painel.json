@@ -1,20 +1,14 @@
 {
-  "data": "2026-12-25T02:21:45.649490+00:00",
-  "testadas": 2,
-  "adicionadas": 1,
+  "data": "2026-12-25T03:33:47.407401+00:00",
+  "testadas": 1,
+  "adicionadas": 0,
   "duplicadas": 0,
   "rejeitadas": 1,
   "detalhes": [
     {
-      "servidor": "http://dbonline.tech-cdn.top:80/get.php",
-      "status": "adicionada",
-      "detalhe": "Xtream ativo (201ms)",
-      "latencia_ms": 201.0
-    },
-    {
-      "servidor": "http://aponteiecair.lat:80/get.php",
+      "servidor": "http://4t75eg.cloud/get.php",
       "status": "offline",
-      "detalhe": "API Xtream falhou (URLError) | Fallback M3U: Servidor inacessível (URLError)"
+      "detalhe": "API Xtream retornou HTML (possível bloqueio de IP de datacenter) | Fallback M3U: Servidor retornou página HTML (possível bloqueio de IP de datacenter/região)"
     }
   ]
 }
