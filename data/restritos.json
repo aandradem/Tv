@@ -11,7 +11,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 578.2,
+        "latencia_ms": 731.2,
         "ativo": true
       }
     ]
@@ -23,21 +23,12 @@
     "categoria": "Adulto",
     "fontes": [
       {
-        "url": "http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72221.m3u8",
-        "nome": "FHD",
-        "referer": "",
-        "agente": "Mozilla/5.0",
-        "chave": "",
-        "latencia_ms": 628.6,
-        "ativo": true
-      },
-      {
         "url": "http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72222.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 675.1,
+        "latencia_ms": 529.8,
         "ativo": true
       },
       {
@@ -46,7 +37,16 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 768.8,
+        "latencia_ms": 550.0,
+        "ativo": true
+      },
+      {
+        "url": "http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72221.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "Mozilla/5.0",
+        "chave": "",
+        "latencia_ms": 717.4,
         "ativo": true
       },
       {
@@ -55,7 +55,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 817.1,
+        "latencia_ms": 565.4,
         "ativo": true
       }
     ]
@@ -67,12 +67,12 @@
     "categoria": "Adulto",
     "fontes": [
       {
-        "url": "http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180154.m3u8",
-        "nome": "HD",
+        "url": "http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180156.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 543.6,
+        "latencia_ms": 615.6,
         "ativo": true
       },
       {
@@ -81,7 +81,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 715.3,
+        "latencia_ms": 629.7,
         "ativo": true
       },
       {
@@ -90,16 +90,16 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 900.3,
+        "latencia_ms": 714.6,
         "ativo": true
       },
       {
-        "url": "http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180156.m3u8",
-        "nome": "FHD",
+        "url": "http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180154.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 994.9,
+        "latencia_ms": 796.4,
         "ativo": true
       },
       {
@@ -108,7 +108,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 754.8,
+        "latencia_ms": 769.8,
         "ativo": true
       }
     ]
@@ -125,7 +125,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 611.9,
+        "latencia_ms": 622.8,
         "ativo": true
       }
     ]
@@ -142,7 +142,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 961.2,
+        "latencia_ms": 717.4,
         "ativo": true
       }
     ]
@@ -159,7 +159,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 655.9,
+        "latencia_ms": 688.6,
         "ativo": true
       }
     ]
@@ -176,7 +176,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 815.8,
+        "latencia_ms": 692.3,
         "ativo": true
       }
     ]
@@ -193,7 +193,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 643.5,
+        "latencia_ms": 626.1,
         "ativo": true
       }
     ]
@@ -210,7 +210,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 761.9,
+        "latencia_ms": 611.9,
         "ativo": true
       }
     ]
@@ -227,7 +227,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 929.9,
+        "latencia_ms": 596.6,
         "ativo": true
       }
     ]
@@ -244,7 +244,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1005.6,
+        "latencia_ms": 847.7,
         "ativo": true
       }
     ]
@@ -261,7 +261,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 518.4,
+        "latencia_ms": 712.1,
         "ativo": true
       }
     ]
@@ -278,7 +278,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1177.1,
+        "latencia_ms": 626.7,
         "ativo": true
       }
     ]
@@ -295,7 +295,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 590.7,
+        "latencia_ms": 705.3,
         "ativo": true
       }
     ]
@@ -312,7 +312,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 569.8,
+        "latencia_ms": 667.9,
         "ativo": true
       }
     ]
@@ -329,7 +329,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 517.4,
+        "latencia_ms": 689.0,
         "ativo": true
       }
     ]
@@ -346,7 +346,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 884.5,
+        "latencia_ms": 649.7,
         "ativo": true
       }
     ]
@@ -363,7 +363,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 738.7,
+        "latencia_ms": 662.0,
         "ativo": true
       }
     ]
@@ -380,7 +380,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 700.3,
+        "latencia_ms": 659.4,
         "ativo": true
       }
     ]
@@ -397,7 +397,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 846.6,
+        "latencia_ms": 949.3,
         "ativo": true
       }
     ]
@@ -414,7 +414,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1048.4,
+        "latencia_ms": 771.1,
         "ativo": true
       }
     ]
@@ -431,7 +431,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2223.2,
+        "latencia_ms": 637.2,
         "ativo": true
       }
     ]
@@ -448,7 +448,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 649.2,
+        "latencia_ms": 646.6,
         "ativo": true
       }
     ]
@@ -465,7 +465,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 576.6,
+        "latencia_ms": 625.8,
         "ativo": true
       }
     ]
@@ -482,7 +482,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 718.4,
+        "latencia_ms": 1669.4,
         "ativo": true
       }
     ]
@@ -499,7 +499,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1768.8,
+        "latencia_ms": 1657.8,
         "ativo": true
       }
     ]
@@ -516,7 +516,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1655.2,
+        "latencia_ms": 1616.7,
         "ativo": true
       }
     ]
@@ -533,7 +533,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1885.2,
+        "latencia_ms": 1921.7,
         "ativo": true
       }
     ]
@@ -550,7 +550,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1818.9,
+        "latencia_ms": 1691.3,
         "ativo": true
       }
     ]
@@ -567,7 +567,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1840.6,
+        "latencia_ms": 1624.1,
         "ativo": true
       }
     ]
@@ -584,7 +584,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2088.5,
+        "latencia_ms": 1658.4,
         "ativo": true
       }
     ]
@@ -601,7 +601,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2247.3,
+        "latencia_ms": 1621.7,
         "ativo": true
       }
     ]
@@ -618,7 +618,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1853.8,
+        "latencia_ms": 1690.1,
         "ativo": true
       }
     ]
@@ -635,7 +635,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1537.1,
+        "latencia_ms": 1611.9,
         "ativo": true
       }
     ]
@@ -652,7 +652,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2301.6,
+        "latencia_ms": 1712.9,
         "ativo": true
       }
     ]
@@ -669,7 +669,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2476.0,
+        "latencia_ms": 1698.1,
         "ativo": true
       }
     ]
@@ -686,7 +686,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2231.2,
+        "latencia_ms": 1635.0,
         "ativo": true
       }
     ]
@@ -703,7 +703,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1964.0,
+        "latencia_ms": 1582.2,
         "ativo": true
       }
     ]
@@ -720,7 +720,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1921.5,
+        "latencia_ms": 1569.7,
         "ativo": true
       }
     ]
@@ -737,7 +737,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2121.2,
+        "latencia_ms": 1635.3,
         "ativo": true
       }
     ]
@@ -754,7 +754,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2004.2,
+        "latencia_ms": 1581.1,
         "ativo": true
       }
     ]
@@ -771,7 +771,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2892.5,
+        "latencia_ms": 1654.0,
         "ativo": true
       }
     ]
@@ -788,7 +788,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2446.8,
+        "latencia_ms": 1514.6,
         "ativo": true
       }
     ]
@@ -805,7 +805,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2738.0,
+        "latencia_ms": 1466.7,
         "ativo": true
       }
     ]
@@ -822,7 +822,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2712.9,
+        "latencia_ms": 1465.0,
         "ativo": true
       }
     ]
@@ -839,7 +839,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 1601.9,
+        "latencia_ms": 1502.6,
         "ativo": true
       }
     ]
@@ -856,7 +856,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2103.5,
+        "latencia_ms": 1481.4,
         "ativo": true
       }
     ]
@@ -873,7 +873,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2440.6,
+        "latencia_ms": 1586.9,
         "ativo": true
       }
     ]
@@ -890,7 +890,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2281.6,
+        "latencia_ms": 1463.6,
         "ativo": true
       }
     ]
@@ -907,7 +907,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2882.6,
+        "latencia_ms": 1461.6,
         "ativo": true
       }
     ]
@@ -924,7 +924,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2262.7,
+        "latencia_ms": 1523.4,
         "ativo": true
       }
     ]
@@ -941,7 +941,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2785.1,
+        "latencia_ms": 1474.7,
         "ativo": true
       }
     ]
@@ -958,7 +958,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2628.8,
+        "latencia_ms": 1448.5,
         "ativo": true
       }
     ]
@@ -975,7 +975,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2711.9,
+        "latencia_ms": 1489.1,
         "ativo": true
       }
     ]
@@ -992,7 +992,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2524.0,
+        "latencia_ms": 1485.2,
         "ativo": true
       }
     ]
@@ -1009,7 +1009,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 3119.3,
+        "latencia_ms": 1479.8,
         "ativo": true
       }
     ]
@@ -1026,7 +1026,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2766.0,
+        "latencia_ms": 1570.0,
         "ativo": true
       }
     ]
@@ -1043,7 +1043,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2539.3,
+        "latencia_ms": 1542.0,
         "ativo": true
       }
     ]
@@ -1060,7 +1060,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 3166.5,
+        "latencia_ms": 1531.8,
         "ativo": true
       }
     ]
@@ -1077,7 +1077,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2694.9,
+        "latencia_ms": 1505.3,
         "ativo": true
       }
     ]
@@ -1094,7 +1094,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2666.2,
+        "latencia_ms": 1528.7,
         "ativo": true
       }
     ]
@@ -1111,7 +1111,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 3063.8,
+        "latencia_ms": 1544.5,
         "ativo": true
       }
     ]
@@ -1128,7 +1128,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 3071.0,
+        "latencia_ms": 1499.1,
         "ativo": true
       }
     ]
@@ -1145,7 +1145,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2712.1,
+        "latencia_ms": 1597.3,
         "ativo": true
       }
     ]
@@ -1162,7 +1162,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 3077.6,
+        "latencia_ms": 1772.1,
         "ativo": true
       }
     ]
@@ -1179,7 +1179,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2823.9,
+        "latencia_ms": 1476.3,
         "ativo": true
       }
     ]
@@ -1196,7 +1196,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 3327.4,
+        "latencia_ms": 1513.1,
         "ativo": true
       }
     ]
@@ -1213,7 +1213,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2715.4,
+        "latencia_ms": 1472.0,
         "ativo": true
       }
     ]
@@ -1230,7 +1230,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2678.7,
+        "latencia_ms": 1477.2,
         "ativo": true
       }
     ]
@@ -1247,7 +1247,7 @@
         "referer": "",
         "agente": "Mozilla/5.0",
         "chave": "",
-        "latencia_ms": 2828.6,
+        "latencia_ms": 1521.2,
         "ativo": true
       }
     ]
