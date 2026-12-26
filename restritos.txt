@@ -40,6 +40,10 @@ fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180153.
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180153.m3u8
 qualidade: FHD
 agente: Mozilla/5.0
+fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180157.m3u8
+url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180157.m3u8
+qualidade: 4K
+agente: Mozilla/5.0
 fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180154.m3u8
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180154.m3u8
 qualidade: HD

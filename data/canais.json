@@ -177,6 +177,15 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
+        "url": "https://live.lixe.net/hls/g3/BAND%20HDTV%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 191.2,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/BAND%20SAT%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
@@ -832,6 +841,15 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 193.9,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
@@ -841,8 +859,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://grupoa.satlabscloud.com.br/GLOBO_RIO/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3679,6 +3697,15 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 200.7,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/Telecine%20FUN%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
@@ -3873,7 +3900,7 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/TNT%20HD%2B%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/TNT%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -3891,7 +3918,7 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/TNT%20UHD%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/TNT%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -5007,7 +5034,7 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/PREMIERE%204%20UHD%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/PREMIERE%204%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -5864,8 +5891,8 @@
     "categoria": "PPV",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8",
-        "nome": "HD",
+        "url": "https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -5882,8 +5909,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -6765,6 +6792,15 @@
     "logo": "https://img.faz-o-eli.online/history2.png",
     "categoria": "Documentários",
     "fontes": [
+      {
+        "url": "https://live.lixe.net/hls/g3/H2%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 196.5,
+        "ativo": true
+      },
       {
         "url": "https://live.lixe.net/hls/g3/H2%20HD%20TV/index.m3u8",
         "nome": "HD",
@@ -8072,7 +8108,7 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/TLC%20UHD%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/TLC%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
