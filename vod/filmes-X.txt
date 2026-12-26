@@ -1,52 +1,44 @@
-X: A Marca da Morte (2022)	dub=18:760104,20:145663,22:386301,22:386300,26:386301,26:386300,30:59349,30:52734,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785916.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784504.mp4	leg=20:158573,30:96208,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794121.mp4,28:1847860
-X: A Marca da Morte 4K (2022)	dub=22:184045,26:184045,30:59349,28:1851434
-X-Men 2 (2003)	dub=18:36658,20:41920,20:2231,22:93054,26:93054,30:59344,30:8201,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785846.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804581.mp4,28:1826896
-X-Men 2 4K (2003)	dub=22:95896,26:95896,30:59344,28:1851778
+O X do Natal (2020)	dub=22:399688,22:399687,26:399688,26:399687,30:10539,28:1880928,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774883.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802264.mp4
+O Xangô de Baker Street (2001)	dub=22:390194,26:390194,30:310715,28:2343479,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800719.mp4
+O Xerife Pistoleiro (2017)	dub=28:1890833
+X: A Marca da Morte (2022)	dub=22:386301,22:386300,26:386301,26:386300,30:52734,30:96208,28:1868399,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784504.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794121.mp4	leg=28:1847860
+X: A Marca da Morte 4K (2022)	dub=22:184045,26:184045,30:59349,28:1851434,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785916.mp4
+X-Men 2 (2003)	dub=22:93054,26:93054,30:8201,28:1826896,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804581.mp4
+X-Men 2 4K (2003)	dub=22:95896,26:95896,30:59344,28:1851778,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785846.mp4
 X Men 4 Origens Wolverine (2009)	dub=28:1827397
-X-Men: Apocalipse (2016)	dub=18:246655,20:41921,20:63940,22:93060,26:93060,30:59354,30:8218,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785948.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804710.mp4,28:1880442
-X-Men: Apocalipse 4K (2016)	dub=22:95901,26:95901,30:59354,28:1852536
-X-Men: Dias de um Futuro Esquecido (2014)	dub=18:127585,20:41922,20:2229,22:93059,26:93059,30:59358,30:8209,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785980.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804645.mp4,28:1825147
-X-Men: Dias de um Futuro Esquecido 4K (2014)	dub=22:95900,26:95900,30:59358,28:1851944
-X-Men: Fênix Negra (2019)	dub=20:41923,20:64993,18:320288,22:93062,26:93062,30:59341,30:59363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785812.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786010.mp4,28:2070757	leg=20:158572
-X Men Fenix Negra 4K (2019)	dub=22:95903,22:29101,26:95903,26:29101,30:59341,30:59363,28:1851795
-X-Men: O Confronto Final (2006)	dub=18:36668,20:41924,20:63937,22:93055,26:93055,30:59367,30:8213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786042.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804676.mp4,28:1827033
-X-Men: O Confronto Final 4K (2006)	dub=22:95897,26:95897,30:59367,28:1854006
-X-Men: O Filme (2000)	dub=18:36657,20:41925,20:239568,22:93053,26:93053,30:59369,30:8219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786073.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804744.mp4,28:1826200
-X-Men: O Filme 4K (2000)	dub=22:95895,26:95895,30:59369,28:1854222
-X-Men Origens Wolverine	dub=22:93056,26:93056,30:8222,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804778.mp4
-X-Men Origens: Wolverine (2009)	dub=18:2080,20:63938
-X-Men Origens: Wolverine (2013)	dub=20:239572,28:1823932
-X-Men: Primeira Classe (2011)	dub=18:49538,20:41926,20:239567,22:93057,26:93057,30:59374,30:8226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786109.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804811.mp4,28:1826209
-X-Men: Primeira Classe 4K (2011)	dub=22:95898,26:95898,30:59374,28:1852540
-Xamã: O Exorcista Pagão (2025)	dub=18:1339166,20:280461,22:357130,22:357129,26:357130,26:357129,30:1326,30:96236,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796089.mp4,28:1868727	leg=30:96236,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794147.mp4,28:1837261
-Xanadu	dub=18:15668,28:1855870
-Xenophobia	dub=18:620014,28:1881403
-Xeque-Mate	dub=30:59379,30:8235,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786140.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804893.mp4	leg=30:96214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794171.mp4
-Xeque-Mate (2006)	dub=18:186,28:1883739
-Xeque-Mate (2020)	dub=18:711819
-Xeque Mate (2024)	dub=18:1217409,20:239563,20:222647,22:251192,22:251191,26:251192,26:251191,28:1872726,28:1859254	leg=28:1837052
+X-Men: Apocalipse (2016)	dub=22:93060,26:93060,30:8218,28:1880442,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804710.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805726.mp4
+X-Men: Apocalipse 4K (2016)	dub=22:95901,26:95901,30:59354,28:1852536,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785948.mp4
+X-Men: Dias de um Futuro Esquecido (2014)	dub=22:93059,26:93059,30:8209,28:1825147,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804645.mp4
+X-Men: Dias de um Futuro Esquecido 4K (2014)	dub=22:95900,26:95900,30:59358,28:1851944,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785980.mp4
+X-Men: Fênix Negra (2019)	dub=22:93062,26:93062,30:8205,28:2070757,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804614.mp4
+X Men Fenix Negra 4K (2019)	dub=22:95903,22:29101,26:95903,26:29101,30:59341,30:59363,28:1851795,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785812.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786010.mp4
+X-Men: O Confronto Final (2006)	dub=22:93055,26:93055,30:8213,28:1827033,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804676.mp4
+X-Men: O Confronto Final 4K (2006)	dub=22:95897,26:95897,30:59367,28:1854006,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786042.mp4
+X-Men: O Filme (2000)	dub=22:93053,26:93053,30:8219,28:1826200,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804744.mp4
+X-Men: O Filme 4K (2000)	dub=22:95895,26:95895,30:59369,28:1854222,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786073.mp4
+X-Men Origens: Wolverine (2013)	dub=22:93056,26:93056,30:8222,28:1823932,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804778.mp4
+X-Men: Primeira Classe (2011)	dub=22:93057,26:93057,30:8226,28:1826209,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804811.mp4
+X-Men: Primeira Classe 4K (2011)	dub=22:95898,26:95898,30:59374,28:1852540,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786109.mp4
+Xamã: O Exorcista Pagão (2025)	dub=22:357130,22:357129,26:357130,26:357129,30:1326,30:96236,28:1868727,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794147.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796089.mp4	leg=28:1837261
+Xanadu (1980)	dub=28:1855870
+Xenophobia (2019)	dub=28:1881403
+Xeque Mate (2006)	dub=22:251192,22:251191,26:251192,26:251191,30:8235,30:96214,28:1883739,28:1872726,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794171.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804893.mp4	leg=28:1837052
 Xeque Mate (2024) (2024)	dub=28:2387280
-Xeque-Mate 4K (2024)	dub=22:265877,26:265877,30:59379,28:1853406
+Xeque-Mate 4K (2024)	dub=22:265877,26:265877,30:59379,28:1853406,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786140.mp4
 Xeque-Mate 4K (2024) (2024)	dub=28:2386917
 Xeque-Mate: O Jogo da Vida (2024)	dub=28:2383754
-Xerife do Oeste	dub=30:35356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780790.mp4
-Xica da Silva	dub=18:238334,22:401546,26:401546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802533.mp4,28:1876455
-Xico, O Cachorro Mágico (2020)	dub=18:749618,20:42580,22:95538,26:95538,28:1824062
-Xing He Ru Meng	dub=18:1359005,22:383886,26:383886,30:307315	leg=18:1359005.mp4?lang=leg,30:307315,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799518.mp4
-Xingu	dub=18:107203,22:114382,26:114382,30:39628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781673.mp4,28:1876263
-XMen Wolverine (2013)	dub=18:219225
-XOXO: A Vida é Uma Festa (2016)	dub=18:352492,22:21198,26:21198,30:33257,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780198.mp4,28:1888172
-Xtremo (2021)	dub=18:726429,20:42581,22:109181,26:109181,30:59386,30:8230,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786165.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804841.mp4,28:1825115
-Xtremo 4K (2021)	dub=22:297491,26:297491,30:59386,28:1853118
-Xuxa e o Tesouro da Cidade Perdida	dub=18:298298,22:390222,26:390222,30:310717,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800404.mp4,28:1863954
-Xuxa e os Duendes	dub=18:84751,28:1827681
-Xuxa e os Duendes 2 No Caminho das Fadas (2002)	dub=18:84756,28:1863676
-Xuxa em Abracadabra	dub=18:84761
-Xuxa em: O Mistério de Feiurinha	dub=18:50642
-Xuxa Gêmeas	dub=18:268702,22:406807,26:406807
+Xerife do Oeste	dub=30:35356,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780790.mp4
+Xica da Silva (1976)	dub=22:401546,26:401546,28:1876455,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802533.mp4
+Xico, O Cachorro Mágico (2020)	dub=22:95538,26:95538,28:1824062
+Xing He Ru Meng	dub=22:383886,26:383886,30:307315,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799518.mp4
+Xingu (2012)	dub=22:114382,26:114382,30:39628,28:1876263,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781673.mp4
+XOXO A Vida e Uma Festa (2016)	dub=22:21198,26:21198,30:33257,28:1888172,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780198.mp4
+Xtremo (2021)	dub=22:109181,26:109181,30:8230,28:1825115,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804841.mp4
+Xtremo 4K (2021)	dub=22:297491,26:297491,30:59386,28:1853118,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786165.mp4
+Xuxa e o Tesouro da Cidade Perdida (2004)	dub=22:390222,26:390222,30:310717,28:1863954,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800404.mp4
+Xuxa e os Duendes 2 No Caminho das Fadas (2002)	dub=28:1863676
+Xuxa e os Duendes (2001)	dub=28:1827681
+Xuxa Gêmeas	dub=22:406807,26:406807,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3086211.mp4
 Xuxa Gêmeas (2006) (2006)	dub=28:2386922
-Xuxa Popstar (2000)	dub=18:84748,28:1863944
-Xuxa Requebra	dub=18:84746,22:390221,26:390221,30:310718,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800433.mp4,28:1887438
-Xuxinha e Guto Contra os Monstros do Espaço	dub=18:71685
-xXx 2: Estado de Emergência (2005)	dub=18:11679,20:239685,20:2233
-xXx: Reativado (2017)	dub=18:47971,20:239684,20:2234,30:8231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804868.mp4	leg=30:308399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799846.mp4
+Xuxa Popstar (2000)	dub=28:1863944
+Xuxa Requebra (1999)	dub=22:390221,26:390221,30:310718,28:1887438,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800433.mp4

@@ -1,619 +1,739 @@
-Вниз	dub=30:307263,30:307361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799577.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799809.mp4	leg=30:307321,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799705.mp4
-Голосовой помощник	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801730.mp4
-المجهولة	dub=30:311334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800440.mp4
-المهايطية	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801932.mp4
-ப்யார் ப்ரேமா கல்யாணம்	dub=30:313270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801131.mp4
-ఉస్తాద్ భగత్ సింగ్	dub=30:313905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805227.mp4
-ది ప్యారడైజ్	dub=22:408177,22:407879,26:408177,26:407879,30:36756,30:53441,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085640.mp4
-000 A.C. (2008)	dub=22:157949,26:157949,30:1409,28:1857286
-000 Espécies de Abelhas	dub=30:59493	leg=18:1053600.mp4?lang=leg,30:59493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785850.mp4
-20.000 Léguas Submarinas	dub=18:173,30:33353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780039.mp4,28:1862793
-20.000 Léguas Submarinas [30266]	dub=18:30266,22:48161,26:48161,30:33353
-23.000 Vidas (2026)	dub=18:1656220,20:303057,22:387495,22:387494,26:387495,26:387494,30:309169,30:309175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800163.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800219.mp4	leg=30:309176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800495.mp4
-000 Vidas 4K	dub=22:387532,26:387532,30:309169
+000 A.C. (2008)	dub=22:157949,26:157949,30:1409,28:1857286,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803134.mp4
+000 Espécies de Abelhas	dub=30:59493,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785850.mp4
+000 Léguas Submarinas (1954)	dub=22:48161,26:48161,30:33353,28:1862793,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780039.mp4
+000 Vidas (2026)	dub=22:387495,22:387494,26:387495,26:387494,30:309175,30:309176,28:2361496,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800219.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800465.mp4
+000 Vidas 4K	dub=22:387532,26:387532,30:309169,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800163.mp4
 000 Vidas 4K (2026) (2026)	dub=28:2388000
-007: A Servico Secreto de Sua Majestade (1969)	dub=18:668,22:382260,22:382259,26:382260,26:382259,30:1354,30:300951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803044.mp4,28:1825248	leg=30:300951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797108.mp4,28:2330603
-007 Cassino Royale (2006)	dub=18:36557,20:91302,22:380548,22:380547,26:380548,26:380547,30:1370,30:290745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803165.mp4,28:1825877	leg=30:290745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796626.mp4,28:2329317
-007: Contra a Chantagem Atômica (1965)	dub=18:660,20:91303,22:382262,22:382261,26:382262,26:382261,30:1358,30:300952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803073.mp4,28:1826930	leg=30:300952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797135.mp4,28:2330593
-007 Contra GoldenEye (1995)	dub=18:710,22:381913,22:381912,26:381913,26:381912,30:1338,30:300953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802912.mp4,28:1826565	leg=30:300953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797162.mp4,28:2330558
-007 Contra Goldfinger (1964)	dub=18:658,20:91304,22:336812,22:336811,26:336812,26:336811,30:1342,30:59508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802949.mp4,28:1826360	leg=30:59508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785983.mp4,28:1845386
-007: Contra o Foguete da Morte (1979)	dub=18:698,20:91305,22:381915,22:381914,26:381915,26:381914,30:1350,30:300954,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803014.mp4,28:1881300	leg=30:300954,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796747.mp4,28:2330589
-007 Contra o Homem com a Pistola de Ouro (1974)	dub=18:682,22:382264,22:382263,26:382264,26:382263,30:1373,30:300955,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803229.mp4,28:1827166	leg=30:300955,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796772.mp4,28:2330585
-007: Contra o Satânico Dr. No (1962)	dub=18:646,20:91306,22:381917,22:381916,26:381917,26:381916,30:1377,30:300956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803261.mp4,28:1826542	leg=30:300956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796794.mp4,28:2330547
-007 Contra Octopussy (1983)	dub=18:700,22:381919,22:381918,26:381919,26:381918,30:1381,30:300957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803294.mp4,28:1826851	leg=30:300957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796817.mp4,28:2330570
-007: Contra Spectre (2015)	dub=18:206647,20:1873,20:91301,22:381921,22:381920,26:381921,26:381920,30:1385,30:300958,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803327.mp4	leg=30:300958,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796837.mp4,28:2332080
-007: Marcado para a Morte (1987)	dub=18:708,22:382269,22:382266,26:382269,26:382266,30:1387,30:300959,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803361.mp4,28:1826942	leg=30:300959,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796857.mp4,28:2332072
-007 Na Mira dos Assassinos	dub=22:381923,22:381922,26:381923,26:381922,30:1389,30:300961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802946.mp4,28:1827242	leg=30:300961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796908.mp4,28:2330596
-007: Nunca Mais Outra Vez (1983)	dub=18:36670,20:91307
-007: O Amanha Nunca Morre (1997)	dub=18:714,22:381925,22:381924,26:381925,26:381924,30:1362,30:306270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803102.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805048.mp4	leg=30:300960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796879.mp4,28:2332069
-007: O Espião Que Me Amava (1977)	dub=18:691,20:91308,22:381927,22:381926,26:381927,26:381926,30:1393,30:300963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802979.mp4,28:1827066	leg=30:300963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796959.mp4,28:2332091
-007: O Mundo Nao e o Bastante (1999)	dub=18:36643,22:381929,22:381928,26:381929,26:381928,30:306271,30:300962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805072.mp4	leg=30:300962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796933.mp4,28:2330551
-007: Operação Skyfall (2012)	dub=18:37724,20:10852,20:91309,22:382277,22:382273,26:382277,26:382273,30:1402,30:300964,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803075.mp4	leg=30:300964,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796981.mp4,28:2330538
-007: Os Diamantes São Eternos (1971)	dub=18:681,20:91310,22:381931,22:381930,26:381931,26:381930,30:1397,30:300965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803011.mp4,28:1859857	leg=30:300965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797005.mp4,28:2330536
-007 Permissao para Matar (1989)	dub=18:709,30:1366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803133.mp4	leg=30:300950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797079.mp4
-007: Quantum of Solace (2008)	dub=18:10764,20:91311,22:382291,22:382288,26:382291,26:382288,30:1401,30:300966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803043.mp4,28:1826574	leg=30:300966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797029.mp4,28:2332043
-007: Sem Tempo para Morrer (2021)	dub=18:370172,20:74573.mkv,20:126622,22:141475,22:141474,26:141475,26:141474,30:53815,30:1405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784541.mp4
-007: Sem Tempo para Morrer (2021) (2021)	leg=20:153738
-007 Sem Tempo para Morrer 4K	dub=22:141466,26:141466,30:53815
-007: Somente para Seus Olhos (1981)	dub=18:699,22:381933,22:381932,26:381933,26:381932,30:1410,30:300967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803166.mp4,28:1827115	leg=30:300967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797059.mp4,28:2332067
-007: Um Novo Dia para Morrer (2002)	dub=18:36669,20:91312,22:381935,22:381934,26:381935,26:381934,30:1346,30:306272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802982.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805092.mp4	leg=30:300968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797088.mp4,28:2330597
+007: A Serviço Secreto de Sua Majestade (1969)	dub=22:382260,22:382259,26:382260,26:382259,30:1354,30:300951,28:1825248,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797108.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803044.mp4	leg=28:2330603
+007: Cassino Royale (2006)	dub=22:380548,22:380547,26:380548,26:380547,30:1370,30:290745,28:1825877,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796626.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803165.mp4	leg=28:2329317
+007 Contra a Chantagem Atômica (1965)	dub=22:382262,22:382261,26:382262,26:382261,30:1358,30:300952,28:1826930,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797135.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803073.mp4	leg=28:2330593
+007 Contra GoldenEye (1995)	dub=22:381913,22:381912,26:381913,26:381912,30:1338,30:300953,28:1826565,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797162.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802912.mp4	leg=28:2330558
+007 Contra Goldfinger (1964)	dub=22:336812,22:336811,26:336812,26:336811,30:1342,30:59508,28:1826360,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785983.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802949.mp4	leg=28:1845386
+007 Contra o Foguete da Morte (1979)	dub=22:381915,22:381914,26:381915,26:381914,30:1350,30:300954,28:1881300,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796747.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803014.mp4	leg=28:2330589
+007 Contra o Homem com a Pistola de Ouro (1974)	dub=22:382264,22:382263,26:382264,26:382263,30:1373,30:300955,28:1827166,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796772.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803229.mp4	leg=28:2330585
+007 Contra o Satânico Dr. No (1962)	dub=22:381917,22:381916,26:381917,26:381916,30:1377,30:300956,28:1826542,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796794.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803261.mp4	leg=28:2330547
+007 Contra Octopussy (1983)	dub=22:381919,22:381918,26:381919,26:381918,30:1381,30:300957,28:1826851,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796817.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803294.mp4	leg=28:2330570
+007 Contra Spectre (2015)	dub=22:381921,22:381920,26:381921,26:381920,30:1385,30:300958,28:1827097,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796837.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803327.mp4	leg=28:2332080
+007: Marcado para a Morte (1987)	dub=22:382269,22:382266,26:382269,26:382266,30:1387,30:300959,28:1826942,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796857.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803361.mp4	leg=28:2332072
+007: Na Mira dos Assassinos (1985)	dub=22:381923,22:381922,26:381923,26:381922,30:1389,30:300961,28:1827242,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796908.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802946.mp4	leg=28:2330596
+007: O Amanhã Nunca Morre (1997)	dub=22:381925,22:381924,26:381925,26:381924,30:300960,30:306270,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796879.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805048.mp4	leg=28:2332069
+007: O Espião Que Me Amava (1977)	dub=22:381927,22:381926,26:381927,26:381926,30:1393,30:300963,28:1827066,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796959.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802979.mp4	leg=28:2332091
+007: O Mundo Não é o Bastante (1999)	dub=22:381929,22:381928,26:381929,26:381928,30:300962,30:306271,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796933.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805072.mp4	leg=28:2330551
+007: Operação Skyfall (2012)	dub=22:382277,22:382273,26:382277,26:382273,30:1402,30:300964,28:1825488,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796981.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803075.mp4	leg=28:2330538
+007: Os Diamantes São Eternos (1971)	dub=22:381931,22:381930,26:381931,26:381930,30:1397,30:300965,28:1859857,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797005.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803011.mp4	leg=28:2330536
+007: Quantum of Solace (2008)	dub=22:382291,22:382288,26:382291,26:382288,30:1401,30:300966,28:1826574,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797029.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803043.mp4	leg=28:2332043
+007: Sem Tempo para Morrer (2021)	dub=22:141475,22:141474,26:141475,26:141474,30:1405,28:1825174,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803104.mp4
+007 Sem Tempo para Morrer 4K	dub=22:141466,26:141466,30:53815,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784541.mp4
+007: Somente para Seus Olhos (1981)	dub=22:381933,22:381932,26:381933,26:381932,30:1410,30:300967,28:1827115,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797059.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803166.mp4	leg=28:2332067
+007: Um Novo Dia para Morrer (2002)	dub=22:381935,22:381934,26:381935,26:381934,30:300968,30:306272,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797088.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805092.mp4	leg=28:2330597
 02 (2006)	dub=28:2415217
 06 (1994)	dub=28:2419360
 (09) (2014)	dub=28:2409569
-0.0MHz	dub=22:383304,22:383303,26:383304,26:383303,30:306426,30:306366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799755.mp4	leg=30:306366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799728.mp4
+0MHz	dub=22:383304,22:383303,26:383304,26:383303,30:306366,30:306426,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799728.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799755.mp4
 0MHz (2019) (2019)	dub=28:2387971
-2.1 ADEUS E PONTO FINAL	dub=30:302742
+2.1 ADEUS E PONTO FINAL	dub=30:302742,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2798521.mp4
 1 Contra Todos (2016)	dub=28:1813051
-1 Contra Todos - O Filme	dub=18:992230
-1 Contra Todos: O Filme 2 (2017)	dub=20:298953
-1 Contra Todos: O Filme 3 (2018)	dub=20:298954
 1 Dia, 2 Pais (1997)	dub=22:367009,22:367008,26:367009,26:367008,28:1862226	leg=28:1840384
-1 Milhão de Seguidores (2024)	dub=18:1117126,20:289035,22:368178,22:368177,26:368178,26:368177,30:99187,30:98938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794431.mp4,28:1872775	leg=30:98938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794338.mp4,28:1840559
-10 000 A C (2008)	dub=18:7840,30:1409,30:289487,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803134.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805050.mp4
-10 Anos de Pura Amizade	dub=18:58547,22:20478,26:20478,30:12148,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774679.mp4,28:1810413
-10 Anos do Impeachment (2026)	dub=18:1761120,22:401856,26:401856,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805590.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802516.mp4
-10 Anos do Impeachment 4K	dub=22:401855,26:401855
+1 Milhão de Seguidores (2024)	dub=22:368178,22:368177,26:368178,26:368177,30:98938,30:99187,28:1872775,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794338.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794431.mp4	leg=28:1840559
+10 000 A C	dub=30:289487,30:300792,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804973.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805050.mp4
+10 Anos de Pura Amizade (2012)	dub=22:20478,26:20478,30:12148,28:1810413,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774679.mp4
+10 Anos do Impeachment	dub=22:401856,26:401856,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802420.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802697.mp4
+10 Anos do Impeachment 4K	dub=22:401855,26:401855,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802516.mp4
 10 Anos do Impeachment 4K (2026) (2026)	dub=28:2387648
-10 Coisas Que Deveríamos Fazer Antes de Nos Separar (2020)	dub=18:534039,20:42016,22:48157,26:48157,30:12150,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774714.mp4,28:1819470
-10 Coisas Que Eu Odeio em Você (1999)	dub=18:4951,20:254055,22:20479,26:20479,30:12157,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774783.mp4,28:1818682
-10 Dias de um Homem Bom (2023)	dub=18:1073337,20:151035,22:188592,22:188591,26:188592,26:188591,30:43435,30:59488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782270.mp4,28:1878677	leg=30:59488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785819.mp4,28:1845048
-10 Dias de um Homem Bom (2023) (2023)	leg=20:153737
-10 Dias de um Homem Curioso (2024)	dub=18:1169361,20:249785,22:294164,22:294163,26:294164,26:294163,30:21035,30:59522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777167.mp4,28:1871674	leg=30:59522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786076.mp4,28:1834876
-10 Dias de um Homem Mau (2023)	dub=18:1074262,20:155836,22:210191,22:210190,26:210191,26:210190,30:53796,30:21040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784814.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777194.mp4	leg=30:59517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786044.mp4,28:1834990
-10 Dias de um Homem Mau 4K (2023)	dub=22:219166,26:219166,30:53796,28:1853243
-10 Horas Para o Natal (2020)	dub=18:714511,20:42167,22:91448,26:91448,30:39661,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781489.mp4,28:1862803
+10 Coisas que Deveríamos Fazer Antes de nos Separar (2020)	dub=22:48157,26:48157,30:12150,28:1819470,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774714.mp4
+10 Coisas que Eu Odeio em Voce (1999)	dub=22:20479,26:20479,30:12157,28:1818682,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774783.mp4
+10 Dias de um Homem Bom (2023)	dub=22:188592,22:188591,26:188592,26:188591,30:43435,30:59488,28:1878677,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782270.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785819.mp4	leg=28:1845048
+10 Dias de um Homem Curioso (2024)	dub=22:294164,22:294163,26:294164,26:294163,30:21035,30:59522,28:1871674,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777167.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786076.mp4	leg=28:1834876
+10 Dias de um Homem Mau (2023)	dub=22:210191,22:210190,26:210191,26:210190,30:21040,30:59517,28:1876802,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777194.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786044.mp4	leg=28:1834990
+10 Dias de um Homem Mau 4K (2023)	dub=22:219166,26:219166,30:53796,28:1853243,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784814.mp4
+10 Horas Para o Natal (2020)	dub=22:91448,26:91448,30:39661,28:1862803,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781489.mp4
 10 Minutos Para Morrer (1983)	dub=28:2394165
-10 Regras Para Salvar um Casamento (2023)	dub=18:1030462,20:257684,22:315169,22:315168,26:315169,26:315168,30:41063,30:59532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781964.mp4,28:1807574	leg=30:59532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786138.mp4,28:1833449
-10 Regras Para Um Relacionamento Aberto	dub=18:216138
-10 Segundos Para Vencer (2018)	dub=18:535105,20:2236,22:20883,26:20883
-100 Coisas	dub=18:546630,22:133772,22:133760,26:133772,26:133760,30:12152,30:59513,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774749.mp4,28:1808197	leg=30:59513,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786013.mp4,28:1845833
-100 Coisas (2018) (2018)	leg=20:153730
-100 Coisas para Fazer Antes de Virar Zumbi (2023)	dub=18:1070514,20:154719,22:207330,22:207329,26:207330,26:207329,30:53807,30:1413,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784900.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803199.mp4	leg=30:59537,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786163.mp4,28:1834275
-100 Coisas para Fazer Antes de Virar Zumbi 4K (2023)	dub=22:207372,26:207372,30:53807,28:1854194
-100 Days to Live	dub=18:639133,28:1879958	leg=18:639133.mp4?lang=leg
-100 DIAS DE CASAMENTO CALOROSO	dub=30:302376	leg=30:302376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798097.mp4
-100 Dias de Dona de casa a Bilionaria	dub=30:303135	leg=30:303135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798960.mp4
-100 Dias de Resistência	dub=18:662876,22:178289,22:178284,26:178289,26:178284,30:36766,30:59527,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781027.mp4,28:1889698	leg=30:59527,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786106.mp4,28:1847974
-100 Dias de Resistência (2019) (2019)	leg=20:153728
-100 Dias para o Natal (2021)	dub=18:878111,20:127399,22:167509,22:167500,26:167509,26:167500,30:39676,30:59542,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781559.mp4,28:1887054	leg=30:59542,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786192.mp4,28:1842599
-100 Dias para o Natal (2021) (2021)	leg=20:153729
-100 Escovadas Antes de Dormir	dub=18:13461,22:319148,22:319147,26:319148,26:319147,30:59546,30:59551,28:1812686	leg=30:59546,30:59551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785744.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785776.mp4,28:1831428
-100 Garotas	dub=18:10035,22:138848,26:138848,30:12167,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774876.mp4,28:1818965
-100% Lobo (2020)	dub=18:520946,20:19279.mkv,22:96835,26:96835,30:8308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773998.mp4,28:1822937
-100 Medos (2022)	dub=18:1024426,20:144739,22:176805,22:176803,26:176805,26:176803,30:12165,30:59556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774845.mp4,28:1819780	leg=30:59556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785804.mp4
-100 Medos (2022) (2022)	leg=20:153731
-100 Metros	dub=18:402693,22:338593,26:338593,30:12161,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774814.mp4,28:1808630
-100 Milhões Antes de Cristo	dub=18:16123
-100 Percent Wolf	dub=22:48158,26:48158,30:59566	leg=30:59566,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785865.mp4,28:1844913
-100 Rifles (1969)	dub=18:37308,20:153346,28:1891264
-100 Yards	dub=22:63110,26:63110,30:59571	leg=30:59571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785896.mp4,28:1827947
-1000% Eu: Crescendo Juntos e Misturados	leg=18:1104004.mp4?lang=leg
-10000 Anos Depois	dub=18:337302
-1001 Historias do Pernalonga (1982)	dub=18:26730
-101 Dalmatas	dub=30:8303,30:59561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773957.mp4	leg=30:59561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785836.mp4
-101 Dálmatas (1961)	dub=20:20997,28:1824651
-101 Dalmatas (1996)	dub=18:11674,22:349837,22:316293,26:349837,26:316293,28:1861693	leg=28:1849350
-101 Dálmatas 2 - A Aventura de Patch em Londres (2003)	dub=18:13654,20:20998,28:1863735
-102 Dalmatas (2000)	dub=18:10481,28:1863933
-103 Gol	dub=18:949811
-1066	dub=18:1149622
+10 Regras Para Salvar um Casamento (2023)	dub=22:315169,22:315168,26:315169,26:315168,30:41063,30:59532,28:1807574,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781964.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786138.mp4	leg=28:1833449
+10 Segundos Para Vencer (2018)	dub=22:20883,26:20883
+100 Coisas (2018)	dub=22:133772,22:133760,26:133772,26:133760,30:12152,30:59513,28:1808197,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774749.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786013.mp4	leg=28:1845833
+100 Coisas para Fazer Antes de Virar Zumbi (2023)	dub=22:207330,22:207329,26:207330,26:207329,30:1413,30:59537,28:1869247,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786163.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803199.mp4	leg=28:1834275
+100 Coisas para Fazer Antes de Virar Zumbi 4K (2023)	dub=22:207372,26:207372,30:53807,28:1854194,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784900.mp4
+100 Days to Live (2019)	dub=28:1879958
+100 DIAS DE CASAMENTO CALOROSO	dub=30:302376,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2798097.mp4
+100 Dias de Dona de casa a Bilionaria	dub=30:303135,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2798960.mp4
+100 Dias de Resistência (2019)	dub=22:178289,22:178284,26:178289,26:178284,30:36766,30:59527,28:1889698,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781027.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786106.mp4	leg=28:1847974
+100 Dias para o Natal (2021)	dub=22:167509,22:167500,26:167509,26:167500,30:39676,30:59542,28:1887054,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781559.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786192.mp4	leg=28:1842599
+100 Escovadas Antes de Dormir (2005)	dub=22:319148,22:319147,26:319148,26:319147,30:59546,30:59551,28:1812686,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785744.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785776.mp4	leg=28:1831428
+100 Garotas (2000)	dub=22:138848,26:138848,30:12167,28:1818965,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774876.mp4
+100% Lobo (2020)	dub=22:96835,26:96835,30:8308,28:1822937,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2773998.mp4
+100 Medos (2022)	dub=22:176805,22:176803,26:176805,26:176803,30:12165,30:59556,28:1819780,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774845.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785804.mp4
+100 Metros (2016)	dub=22:338593,26:338593,30:12161,28:1808630,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774814.mp4
+100 Percent Wolf (2020)	dub=22:48158,26:48158,30:59566,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785865.mp4	leg=28:1844913
+100 Rifles (1969)	dub=28:1891264
+100 Yards (2019)	dub=22:63110,26:63110,30:59571,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785896.mp4	leg=28:1827947
+101 Dálmatas (1996)	dub=22:349837,22:316293,26:349837,26:316293,30:8303,30:59561,28:1861693,28:1824651,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2773956.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2773957.mp4	leg=28:1849350
+101 Dalmatas 2 - A Aventura de Patch em Londres (2003)	dub=28:1863735
+102 Dalmatas (2000)	dub=28:1863933
 1066: A Batalha Pela Terra Media 1 (2009)	dub=28:1883416
-10DANCE (2025)	dub=18:1400032,20:281030,22:358434,22:358040,26:358434,26:358040,30:310509,30:140,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800454.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795858.mp4	leg=30:59576,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785930.mp4,28:1838961
+10DANCE (2025)	dub=22:358434,22:358040,26:358434,26:358040,30:140,30:59576,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785930.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795858.mp4	leg=28:1838961
 10DANCE - 2025 (L) (2025)	dub=28:1817803
-10DANCE 4K	dub=22:389266,26:389266,30:310509
+10DANCE 4K	dub=22:389266,26:389266,30:310509,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800454.mp4
 10DANCE 4K (2025) (2025)	dub=28:2386840
-10x10 - O Cativeiro	dub=18:505177,22:22671,26:22671,28:1886077
+10x10 - O Cativeiro (2018)	dub=22:22671,26:22671,28:1886077
 11/09: Os Quatro Voos Fatais	dub=22:286346,26:286346
 11/09: Os Quatro Voos Fatais (2021) (2021)	dub=28:2393730
-11 (2017)	dub=20:284298
 11/9 (2002)	dub=28:2416838
-11/9: A Vida Sob Ataque (2021)	dub=18:871082,20:65545,22:127429,26:127429,28:1875085
-11/9: Ataque ao Pentágono	dub=18:413691,22:313839,22:313838,26:313839,26:313838,28:1889691	leg=28:1843766
-11 de Setembro 25 Anos Depois (2026)	dub=22:395114,26:395114,30:314468,30:314469	leg=18:1752154.mp4?lang=leg,30:314468,30:314469,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801190.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801220.mp4
-11 de Setembro: No Gabinete de Crise do Presidente	dub=18:848981,28:1876696	leg=28:2330615
-11 de Setembro: No Gabinete de Crise do Presidente (2021) (2021)	leg=20:153739
-113 anos da górias do Real Madrid F.C	dub=20:62569
-118 Dias	dub=18:222649
-119 Ataque ao Pentágono	dub=30:59584	leg=30:59584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785962.mp4
-12	dub=18:20714,28:2414424
-12 Anos de Escravidão (2013)	dub=18:76203,20:275840,22:352193,22:352192,26:352193,26:352192,30:22034,30:59589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777495.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777519.mp4	leg=30:59589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785992.mp4,28:1837595
-12 Encontros Antes do Natal	dub=18:1600653,28:2427136
-12 Encontros de Natal (2020)	dub=18:737778
-12 Feet Deep (2017)	dub=20:152625,22:218891,26:218891,30:59594,28:1874356	leg=18:459928.mp4?lang=leg,30:59594,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786025.mp4,28:1845813
-12 Heróis (2018)	dub=18:429351,20:677,22:20884,26:20884,30:22043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777580.mp4,28:1890101
-12 Homens e Uma Sentença	dub=18:389,22:382299,22:382295,26:382299,26:382295,30:22039,30:300969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777553.mp4,28:1815039	leg=30:300969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796778.mp4,28:2330553
-12 Horas (2012)	dub=18:79548,28:1872538
-12 Horas de Fúria Infinda	dub=18:1339149,22:377212,22:377211,26:377212,26:377211,30:254215,30:254681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796090.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804672.mp4,28:2383767	leg=30:254257,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795660.mp4,28:2325208
-12 Horas de Fúria Infinda 4K (2024)	dub=22:377105,26:377105,30:254215,28:2323982
-12 Horas Para o Fim do Mundo. (2022)	dub=18:864101,20:215491,22:233529,22:233527,26:233529,26:233527,30:22053,30:59599,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777234.mp4,28:1861612	leg=30:59599,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786057.mp4,28:1829025
-12 Horas para Sobreviver: O Ano da Eleição (2016)	dub=18:316727,20:152626,22:388436,22:388435,26:388436,26:388435,30:309812,30:309816,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805232.mp4	leg=30:309816,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800502.mp4
-12 Hour Shift	dub=22:75637,26:75637,30:59604,28:1878035	leg=30:59604,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786088.mp4,28:1850060
+11/9: A Vida Sob Ataque (2021)	dub=22:127429,26:127429,28:1875085
+11/9: Ataque ao Pentágono (2016)	dub=22:313839,22:313838,26:313839,26:313838,28:1889691	leg=28:1843766
+11 de Setembro 25 Anos Depois (2026)	dub=22:395114,26:395114,30:314468,30:314469,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801190.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801220.mp4
+11 de Setembro: No Gabinete de Crise do Presidente (2021)	dub=28:1876696	leg=28:2330615
+119 Ataque ao Pentágono	dub=30:59584,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785962.mp4
+12 (2007)	dub=28:2414424
+12 Anos De Escravidao (2013)	dub=22:352193,22:352192,26:352193,26:352192,30:22034,30:59589,28:1876068,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777495.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777519.mp4	leg=28:1837595
+12 Encontros Antes do Natal (2026)	dub=28:2427136,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3620757.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3620868.mp4
+12 Feet Deep (2018)	dub=22:218891,26:218891,30:59594,28:1874356,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786025.mp4	leg=28:1845813
+12 Herois (2018)	dub=22:20884,26:20884,30:22043,28:1890101,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777580.mp4
+12 Homens e uma Sentença (1957)	dub=22:382299,22:382295,26:382299,26:382295,30:22039,30:300969,28:1815039,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777553.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796778.mp4	leg=28:2330553
+12 Horas (2012)	dub=28:1872538
+12 Horas de Fúria Infinda (2024)	dub=22:377212,22:377211,26:377212,26:377211,30:254243,30:254257,28:2383767,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795660.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795969.mp4	leg=28:2325208
+12 Horas de Fúria Infinda 4K (2024)	dub=22:377105,26:377105,30:254215,28:2323982,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796090.mp4
+12 Horas Para o Fim do Mundo (2022)	dub=22:233529,22:233527,26:233529,26:233527,30:22053,30:59599,28:1861612,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777234.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786057.mp4	leg=28:1829025
+12 Horas para Sobreviver O Ano da Eleição	dub=22:388436,22:388435,26:388436,26:388435,30:309812,30:309816,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800502.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805232.mp4
+12 Hour Shift (2020)	dub=22:75637,26:75637,30:59604,28:1878035,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786088.mp4	leg=28:1850060
 12 Moedas (2020)	dub=22:201993,26:201993,28:1864268
-12 Noites	dub=18:603488,30:22048,30:59609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777207.mp4	leg=30:59609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786129.mp4
-12.12 O Dia	dub=22:378983,26:378983,30:256202	leg=30:256202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796749.mp4,28:2328481
-12 Órfãos Poderosos (2021)	dub=18:625169,20:73532,22:125885,22:125880,26:125885,26:125880,30:22062,30:59623,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777292.mp4,28:1875832	leg=30:59623,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785775.mp4,28:1843611
-12 Órfãos Poderosos (2021) (2021)	leg=20:153736
-12 Presentes de Natal	dub=18:363483,22:355697,22:355696,26:355697,26:355696,30:41082,30:59618,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781703.mp4,28:1862022	leg=30:59618,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786179.mp4,28:1838792
-12 Rodadas	dub=22:173694,26:173694,30:1418,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803230.mp4,28:1859894
-12 Rounds 2: Reloaded	dub=18:195269,28:1827391
-12 Rounds (2009)	dub=18:17134
-12 Rounds 3 Cacada Mortal (2015)	dub=18:351901,28:1880073
-12 Vésperas de Natal (2022)	dub=18:1034168,20:169605,22:227020,22:227016,26:227020,26:227016,30:39671,30:59613,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781537.mp4,28:1821342	leg=30:59613,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786156.mp4,28:1832791
-126 Cabides Simone e Simaria	dub=20:102056
-127 Horas (2010)	dub=18:44115,22:20885,26:20885,30:22057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777265.mp4,28:1827211
-13º Andar (1999)	dub=18:1090,22:401968,22:401483,26:401968,26:401483,30:43431,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782243.mp4,28:1882977	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802648.mp4
-13 Assassinos (2010)	dub=18:58857,20:2237,22:22523,26:22523,30:1427,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803329.mp4,28:1825432
-13 Cameras (2016)	dub=18:347751
-13 Dias, 13 Noites (2025)	dub=18:1254135,20:297249,22:378213,22:378212,26:378213,26:378212,28:2325368	leg=28:2325461
-13 Dias no Lago da Morte (2024)	dub=18:1381216,20:291483,22:370296,22:370295,26:370296,26:370295,30:249256,30:249194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794593.mp4,28:1826044	leg=30:249194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794556.mp4,28:1839234
-13 Dias Que Abalaram o Mundo	dub=18:11973
-13º Distrito.1	dub=30:290718
-13º Distrito (2014)	dub=18:254473,20:239614,22:380500,22:380499,26:380500,26:380499,30:256157,30:290746,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804952.mp4	leg=30:290746,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796660.mp4,28:2328521
-13° Distrito - Ultimato	dub=22:19928,26:19928,30:1431,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803362.mp4,28:1858264
-13 exorcismos (2022)	dub=18:1026563,20:151944,20:152627,22:193466,22:193465,26:193466,26:193465,30:46504,30:59633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783209.mp4	leg=30:59633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785839.mp4,28:1848181
-13 Exorcismos Leg (2022) (2022)	leg=20:153733
-13 Fantasmas (2001)	dub=18:9378,22:388670,22:388669,26:388670,26:388669,30:46509,30:310023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783239.mp4,28:1868707	leg=30:310023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800326.mp4
-13 Horas: Os Soldados Secretos de Benghazi (2016)	dub=18:300671,20:678,22:19879,26:19879,30:1419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803263.mp4,28:1888971
+12 Noites	dub=30:22048,30:59609,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777207.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786129.mp4
+12: O Dia (2023)	dub=22:378983,26:378983,30:256202,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796749.mp4	leg=28:2328481
+12 Órfãos Poderosos (2021)	dub=22:125885,22:125880,26:125885,26:125880,30:22062,30:59623,28:1875832,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777292.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785775.mp4	leg=28:1843611
+12 Presentes de Natal (2015)	dub=22:355697,22:355696,26:355697,26:355696,30:41082,30:59618,28:1862022,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781703.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786179.mp4	leg=28:1838792
+12 Rodadas (2009)	dub=22:173694,26:173694,30:1418,28:1859894,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803230.mp4
+12 Rounds 2 - Reloaded (2013)	dub=28:1827391
+12 Rounds 3 - Cacada Mortal (2015)	dub=28:1880073
+12 Vésperas de Natal (2022)	dub=22:227020,22:227016,26:227020,26:227016,30:39671,30:59613,28:1821342,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781537.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786156.mp4	leg=28:1832791
+127 Horas (2010)	dub=22:20885,26:20885,30:22057,28:1827211,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777265.mp4
+13º Andar (1999)	dub=22:401968,22:401483,26:401968,26:401483,30:43431,28:1882977,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782243.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802648.mp4
+13 Assassinos (2010)	dub=22:22523,26:22523,30:1427,28:1825432,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803329.mp4
+13 Dias, 13 Noites (2025)	dub=22:378213,22:378212,26:378213,26:378212,28:2325368	leg=28:2325461
+13 Dias no Lago da Morte (2024)	dub=22:370296,22:370295,26:370296,26:370295,30:249194,30:249256,28:1826044,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794556.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794593.mp4	leg=28:1839234
+13º Distrito.1	dub=30:290718,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805115.mp4
+13º Distrito (2014)	dub=22:380500,22:380499,26:380500,26:380499,30:256157,30:290746,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796660.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804952.mp4	leg=28:2328521
+13° Distrito - Ultimato (2009)	dub=22:19928,26:19928,30:1431,28:1858264,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803362.mp4
+13 exorcismos (2022)	dub=22:193466,22:193465,26:193466,26:193465,30:46504,30:59633,28:1867990,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783209.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785839.mp4	leg=28:1848181
+13 Fantasmas (2001)	dub=22:388670,22:388669,26:388670,26:388669,30:46509,30:310023,28:1868707,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783239.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800326.mp4
+13 Horas: Os Soldados Secretos de Benghazi (2016)	dub=22:19879,26:19879,30:1419,28:1888971,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803263.mp4
 13 Minutos (2015)	dub=28:1876450
-13 Minutos de Tormenta (2021)	dub=18:787723,20:113139,22:394768,22:394767,26:394768,26:394767,30:1435,30:59628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803394.mp4,28:1859484	leg=30:59628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785806.mp4,28:1837315
-13 Minutos de Tormenta (2021) (2021)	leg=20:153734
-13 Noites	dub=30:255378,30:255419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796131.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796199.mp4	leg=30:255379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796161.mp4
-13: O Jogador (2010)	dub=18:44982,22:98403,26:98403,30:22067,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777320.mp4,28:1873639
-13: O Musical (2022)	dub=18:673271,20:128726,22:169716,22:169705,26:169716,26:169705,30:53025,30:59643,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784728.mp4,28:1862615	leg=30:59643,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785893.mp4,28:1849539
-13: O Pavilhão da Morte (2021)	dub=18:891910,20:169594,22:227399,22:227398,26:227399,26:227398,30:1423,30:59638,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803296.mp4,28:1859685	leg=20:154886,30:59638,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785866.mp4,28:1842637
-13 Sentimentos (2024)	dub=18:1125953,20:248909,22:377696,26:377696,30:254300,30:254677,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796230.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796253.mp4,28:1819979
-1303: Apartamento do Mal (2012)	dub=18:160070,20:152629,30:46514,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783265.mp4
-137 Disparos	dub=22:297811,22:297810,26:297811,26:297810,30:59647,28:1864645	leg=30:59647,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785927.mp4,28:1850069
-137 Disparos (2021) (2021)	leg=20:153727
+13 Minutos de Tormenta (2021)	dub=22:394768,22:394767,26:394768,26:394767,30:1435,30:59628,28:1859484,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785806.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803394.mp4	leg=28:1837315
+13 Noites	dub=30:255378,30:255379,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796131.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796161.mp4
+13 O Jogador (2010)	dub=22:98403,26:98403,30:22067,28:1873639,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777320.mp4
+13: O Musical (2022)	dub=22:169716,22:169705,26:169716,26:169705,30:53025,30:59643,28:1862615,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784728.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785893.mp4	leg=28:1849539
+13: O Pavilhão da Morte (2021)	dub=22:227399,22:227398,26:227399,26:227398,30:1423,30:59638,28:1859685,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785866.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803296.mp4	leg=28:1842637
+13 Sentimentos (2024)	dub=22:377696,26:377696,30:254300,30:254677,28:1819979,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796230.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796253.mp4
+137 Disparos (2021)	dub=22:297811,22:297810,26:297811,26:297810,30:59647,28:1864645,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785927.mp4	leg=28:1850069
 14+ (2015)	dub=28:2408781
-14 Cartas de Amor (2022)	dub=20:126328,22:161973,22:161969,26:161973,26:161969,30:41068,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781990.mp4,28:1821263
-14 Cartas de Amor (2022) (2022)	leg=20:153741
+14 Cartas de Amor (2022)	dub=22:161973,22:161969,26:161973,26:161969,30:41068,28:1821263,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781990.mp4
 14 Days (2021)	dub=28:2381075
-14 Dias	dub=22:189930,22:189901,26:189930,26:189901,30:22071,30:59652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777345.mp4,28:1817242	leg=30:59652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785960.mp4,28:1849039
 14 Dias, 12 Noites (2019)	dub=22:196741,22:196740,26:196741,26:196740,28:1812266	leg=28:1847136
-14 Dias (2022) (2021)	leg=20:153740
-14 Lâminas	dub=18:34179
-14 Montanhas, 8 Mil Metros e 7 Meses (2021)	dub=18:890825,22:141509,22:141502,26:141509,26:141502,28:1866924
+14 Dias (2022)	dub=22:189930,22:189901,26:189930,26:189901,30:22071,30:59652,28:1817242,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777345.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785960.mp4	leg=28:1849039
+14 Montanhas, 8 Mil Metros e 7 Meses (2021)	dub=22:141509,22:141502,26:141509,26:141502,28:1866924
 14 Nunca Mais Outra Vez (1983)	dub=28:1827613
-1408 (2007)	dub=18:3021,22:388438,22:388437,26:388438,26:388437,30:309834,30:309815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800115.mp4,28:1886348	leg=30:309815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800472.mp4
-15 Anos em Silêncio	dub=18:1182222,22:332837,22:332836,26:332837,26:332836,30:22076,30:59671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777373.mp4,28:1886846	leg=30:59671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786083.mp4,28:1831401
-15 Assassinatos	dub=18:766406,28:1878057
-15 Câmeras (2023)	dub=18:1179558,20:274525,22:347322,22:347321,26:347322,26:347321,30:46519,30:59657,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783295.mp4,28:1872980	leg=30:59657,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785989.mp4,28:1843431
-15 Minutes of Shame	dub=22:133039,26:133039,30:59667	leg=30:59667,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786054.mp4,28:1848169
-15 Minutes of Shame (2021) (2021)	leg=20:153743
-15 Minutos (2001)	dub=18:2749,22:380443,22:380442,26:380443,26:380442,30:1446,30:59662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803004.mp4,28:1879112	leg=30:59662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786022.mp4,28:1841049
-15 Minutos de Guerra (2019)	dub=18:484638,20:679,22:22672,26:22672,30:1450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803038.mp4,28:1889973
+1408 (2007)	dub=22:388438,22:388437,26:388438,26:388437,30:309815,30:309834,28:1886348,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800115.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800472.mp4
+15 Anos em Silêncio (2024)	dub=22:332837,22:332836,26:332837,26:332836,30:22076,30:59671,28:1886846,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777373.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786083.mp4	leg=28:1831401
+15 Assassinatos (2020)	dub=28:1878057
+15 Câmeras (2023)	dub=22:347322,22:347321,26:347322,26:347321,30:46519,30:59657,28:1872980,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783295.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785989.mp4	leg=28:1843431
+15 Minutes of Shame (2021)	dub=22:133039,26:133039,30:59667,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786054.mp4	leg=28:1848169
+15 Minutos (2001)	dub=22:380443,22:380442,26:380443,26:380442,30:1446,30:59662,28:1879112,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786022.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803004.mp4	leg=28:1841049
+15 Minutos de Guerra (2019)	dub=22:22672,26:22672,30:1450,28:1889973,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803038.mp4
 15 Years (2019)	dub=28:1815742
-15h17 - Trem Para Paris (2018)	dub=18:453201,20:41705,20:297721,22:378647,22:378646,26:378647,26:378646,30:53805,30:22094,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784871.mp4	leg=30:255438,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796208.mp4,28:2325788
-15h17 - Trem Para Paris 4K (2018)	dub=22:23918,26:23918,30:53805,28:1854807
+15h17: Trem Para Paris (2018)	dub=22:378647,22:378646,26:378647,26:378646,30:22094,30:255438,28:1872864,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777477.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796208.mp4	leg=28:2325788
+15h17 - Trem Para Paris 4K (2018)	dub=22:23918,26:23918,30:53805,28:1854807,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784871.mp4
 16 (2007)	dub=28:2414422
-16 Desejos (2010)	dub=18:40205,20:281911,22:101650,26:101650,30:22080,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777396.mp4,28:1856828
-16 Extremos	leg=18:414523.mp4?lang=leg
-16 Para Sempre	dub=18:226179
-16 Quadras	dub=18:2207,28:1827472
+16 Desejos (2010)	dub=22:101650,26:101650,30:22080,28:1856828,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777396.mp4
+16 Quadras (2006)	dub=28:1827472
 17 (2026)	dub=28:2419585
-17 Outra Vez (2009)	dub=18:16996,20:242611,22:122904,22:20480,26:122904,26:20480,30:12174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774936.mp4
-17 Quebras de coração	dub=20:299440
+17 Outra Vez	dub=22:122904,22:20480,26:122904,26:20480,30:12174,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774936.mp4
 171 (2023)	dub=28:2367109
 18 (2018)	dub=28:2403252
-18 Anos Depois	dub=18:1188258,22:282064,26:282064,30:59681,28:1819634	leg=30:59681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786146.mp4,28:1845764
-18 Anos e Ainda Virgem	dub=18:14912
-18 Presentes	dub=18:630220,28:1863690
-18 Presents	dub=22:110838,26:110838,30:59686	leg=30:59686,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786169.mp4,28:1850893
-18 Rosas (2026)	dub=18:1631917,20:293844,22:373365,22:373364,26:373365,26:373364,30:253285,30:251684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795280.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795437.mp4	leg=18:1631917.mp4?lang=leg,30:251685,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795463.mp4,28:2055406
-18 Rosas 4K (2026)	dub=22:373785,26:373785,30:253285,28:2055468
-180 (2026)	dub=18:1659087,20:294600,22:374616,22:374615,26:374616,26:374615,30:253333,30:254679,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795401.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796308.mp4	leg=30:253335,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795679.mp4,28:2055769
-19 Ano Para Amar Voce	dub=30:303333,30:303498	leg=30:303333,30:303498,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799087.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799484.mp4
+18 Anos Depois (2024)	dub=22:282064,26:282064,30:59681,28:1819634,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786146.mp4	leg=28:1845764
+18 Presentes (2020)	dub=28:1863690
+18 Presents (2020)	dub=22:110838,26:110838,30:59686,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786169.mp4	leg=28:1850893
+18 Rosas (2026)	dub=22:373365,22:373364,26:373365,26:373364,30:251684,30:251685,28:2055406,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795437.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795463.mp4	leg=28:2055406
+18 Rosas 4K (2026)	dub=22:373785,26:373785,30:253285,28:2055468,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795280.mp4
+180 (2026)	dub=22:374616,22:374615,26:374616,26:374615,30:253333,30:253335,28:2055769,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795401.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795679.mp4	leg=28:2055769
+19 Ano Para Amar Voce	dub=30:303333,30:303498,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799087.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799484.mp4
 19 Anos Para Amar Voce Parte 1	dub=22:389463,26:389463
 19 Anos Para Amar Voce Parte 2	dub=22:389464,26:389464
-19 Outra Vez (2024)	dub=18:1249199,20:302173,22:386726,22:386725,26:386726,26:386725,30:308618,30:308673,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800027.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800062.mp4	leg=30:308627,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799956.mp4
-1911: A Revolução (2011)	dub=18:76349,30:22085,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777423.mp4
-1917 (2019)	dub=18:530915,20:40896,22:386209,22:386208,26:386209,26:386208,30:53818,30:1438,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784572.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802939.mp4	leg=30:59691,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786197.mp4,28:1849559
-1917 (2019) (1917)	dub=20:41706
-1917 (2019) (2019)	leg=20:153745
-1917 4K (2019)	dub=22:44190,26:44190,30:53818,28:1852338
-1922	dub=18:452507,28:1878025
-1941: Uma Guerra Muito Louca (1979)	dub=18:11519,22:400027,22:400026,26:400027,26:400026,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802342.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802277.mp4
+19 Outra Vez (2024)	dub=22:386726,22:386725,26:386726,26:386725,30:308618,30:308627,28:2338692,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799956.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800027.mp4
+1917 (2019)	dub=22:386209,22:386208,26:386209,26:386208,30:1438,30:59691,28:1888884,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786197.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802939.mp4	leg=28:1849559
+1917 4K (2019)	dub=22:44190,26:44190,30:53818,28:1852338,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784572.mp4
+1922 (2017)	dub=28:1878025
+1941 Uma Guerra Muito Louca	dub=22:400027,22:400026,26:400027,26:400026,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802277.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802342.mp4
 1941: Uma Guerra Muito Louca (1979) (1979)	dub=28:2388079
-1942: A Batalha Desconhecida (2019)	dub=18:647498,20:159386
-宇宙大戦争 (1959)	dub=30:36756,30:307323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780942.mp4,28:2385218	leg=30:301291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797160.mp4,28:2384848
 1962 Halloween Massacre (2023)	dub=28:1870766
-1964: O Brasil Entre Armas e Livros (2019)	dub=18:847155,20:40567,30:37483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781082.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802211.mp4,28:1864943
-1975 O Ano Do Colapso	dub=22:358127,26:358127,30:59700	leg=30:59700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785787.mp4,28:1839040
+1964: O Brasil Entre Armas e Livros (2019)	dub=28:1864943
+1975: O Ano Do Colapso (2025)	dub=22:358127,26:358127,30:59700,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785787.mp4	leg=28:1839040
 1976 (2022)	dub=28:1815979
-鄧麗君的1978 香港篇	dub=18:1004027,22:329426,22:329425,26:329426,26:329425,30:46524,30:59696
-1978 (2025)	dub=18:591274,20:264123,30:46524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783328.mp4,28:1872166	leg=30:59696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785755.mp4,28:1843726
-1984	dub=18:9314
-1985	dub=30:53801,30:22103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784845.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777670.mp4	leg=30:59677,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786115.mp4
-1985 4K	dub=30:53801
-1992黄子华栋笃笑：跟住去边度	dub=18:1104871,22:307321,22:307320,26:307321,26:307320,30:21068,30:59705
-1992 (2024)	dub=18:413846,20:250936,30:21068,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777535.mp4,28:1877562	leg=30:59705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785816.mp4,28:1848531
-1BR	dub=22:47400,26:47400,30:59715	leg=30:59715,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785879.mp4,28:1848137
+1978 (2025)	dub=22:329426,22:329425,26:329426,26:329425,30:46524,30:59696,28:1872166,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783328.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785755.mp4	leg=28:1843726
+1985	dub=30:22103,30:59677,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777670.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786115.mp4
+1985 4K	dub=30:53801,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784845.mp4
+1992 (2024)	dub=22:307321,22:307320,26:307321,26:307320,30:21068,30:59705,28:1877562,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777535.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785816.mp4	leg=28:1848531
+1BR (2019)	dub=22:47400,26:47400,30:59715,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785879.mp4	leg=28:1848137
 1BR O Apartamento (2019)	dub=28:1871002
-3.2.1 ADEUS E PONTO FINAL	leg=30:302742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798521.mp4
-एलएसडी 2: लव, सेक्स और धोखा 2 (2024)	dub=18:1086726
-2:22 (2009)	dub=20:282336
 2:22 - Encontro Marcado (2017)	dub=22:339275,22:339274,26:339275,26:339274,28:1881136	leg=28:1828373
-2 Campeões de Shaolin	dub=18:61037
-2 Coelhos	dub=18:102784,22:204229,26:204229,30:1442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802971.mp4,28:1879758
-2 Corações (2020)	dub=18:710356,20:42608,22:112476,26:112476,30:53811,30:41058,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784929.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781939.mp4,28:1816335
-2 Corações 4K (2020)	dub=22:196304,26:196304,30:53811,28:1853521
-2 Dias em Nova York	dub=18:84165,22:139265,26:139265,30:12170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774907.mp4,28:1819119
-2 Filhos de Francisco (2005)	dub=18:49367,20:1805,22:20887,26:20887,30:22098,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777503.mp4,28:1888280
-2 Mais 2	dub=22:329590,26:329590,30:12179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774966.mp4,28:1810517
-2 Minutos de Fama (2020)	dub=18:698783,20:64999,22:48156,26:48156,30:12183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774988.mp4,28:1809987
-2 Pais	dub=30:97847,30:97926,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794158.mp4	leg=30:97926,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794167.mp4
-2 Perdidos numa Noite Suja	dub=18:82148,28:2416839
-2: Possuídos (2009)	dub=18:10664,20:254538,22:380588,22:380587,26:380588,26:380587,30:290814,30:290747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796856.mp4	leg=30:290747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796695.mp4,28:2328580
-2 Posuidos	dub=22:100111,26:100111,30:46557,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782930.mp4,28:1869938
-పుష్పా 2 - The Rule (2024)	dub=18:857598,20:280278,30:8295,28:2385214	leg=28:2384496
+2 Coelhos (2012)	dub=22:204229,26:204229,30:1442,28:1879758,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802971.mp4
+2 Corações (2020)	dub=22:112476,26:112476,30:41058,28:1816335,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781939.mp4
+2 Corações 4K (2020)	dub=22:196304,26:196304,30:53811,28:1853521,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784929.mp4
+2 Dias em Nova York (2012)	dub=22:139265,26:139265,30:12170,28:1819119,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774907.mp4
+2 Filhos de Francisco (2005)	dub=22:20887,26:20887,30:22098,28:1888280,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777503.mp4
+2 Mais 2 (2012)	dub=22:329590,26:329590,30:12179,28:1810517,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774966.mp4
+2 Minutos de Fama (2020)	dub=22:48156,26:48156,30:12183,28:1809987,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774988.mp4
+2 Pais	dub=30:97847,30:97926,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794158.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794167.mp4
+2 Perdidos numa Noite Suja (2002)	dub=28:2416839
+2: Possuídos (2009)	dub=22:380588,22:380587,26:380588,26:380587,30:290747,30:290814,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796695.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796856.mp4	leg=28:2328580
+2 Posuidos (2009)	dub=22:100111,26:100111,30:46557,28:1869938,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782930.mp4
+పుష్పా 2 - The Rule (2024)	dub=30:8295,28:2385214,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805042.mp4	leg=28:2384496
 20,000 Espécies de Abelhas (2023)	dub=22:318614,26:318614	leg=28:1849722
-20 (2018)	dub=20:65246
-20 Anos + Jovem (2013)	dub=18:173185,20:258684
-20 Anos Mais Jovem	dub=22:20481,26:20481,30:12192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774854.mp4,28:1810120
-20 Days in Mariupol	dub=18:1058616,22:246807,26:246807,30:59710	leg=30:59710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785851.mp4
-20 Dias em Mauripol (2023)	dub=20:242890,22:275473,22:275472,26:275473,26:275472,30:40503,28:1889645	leg=30:40503,28:1829479
+20 Anos Mais Jovem (2013)	dub=22:20481,26:20481,30:12192,28:1810120,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774854.mp4
+20 Days in Mariupol	dub=22:246807,26:246807,30:59710,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785851.mp4
+20 Dias em Mauripol (2023)	dub=22:275473,22:275472,26:275473,26:275472,30:40503,28:1889645	leg=28:1829479
 20 Mil Especies de Abelhas (2023)	dub=28:1813586
-20 Passos Abaixo	dub=18:259879
-200 MPH	dub=18:63297
-200% Wolf (2024)	dub=18:974663,28:1855988
-2000 Metros até Andriivka	dub=22:362245,26:362245,30:59720	leg=30:59720,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785910.mp4,28:1839679
+200 Wolf (2024)	dub=28:1855988
+2000 Metros até Andriivka (2025)	dub=22:362245,26:362245,30:59720,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785910.mp4	leg=28:1839679
 2000 Mules (2022)	dub=28:1865480
-2000 Mules (2022) (2022)	leg=20:153748
-2001 Maníacos	dub=18:10845,28:2335256
-2001: Uma Odisséia no Espaço (1968)	dub=18:62,20:1875,22:185619,26:185619,30:35359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780820.mp4,28:1880860
-(2007)	dub=20:254537,28:2361412,28:1885456	leg=28:2385164
-2010: O Ano em que Faremos Contato	dub=18:4437
-2012 (2009)	dub=18:14161,20:258835,22:394474,22:19880,26:394474,26:19880,30:1454,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803098.mp4,28:1826558
-2019: O Ano da Extinção (2010)	dub=22:388440,22:388439,26:388440,26:388439,30:33338,30:309817,28:1856527
-木兰：横空出世 (2020)	dub=20:73786
-다신, 태어나, 다시 (2020)	dub=20:74034
-물방울을 그리는 남자 (2021)	dub=20:74035
-2021 Oscar Nominated Short Films: Animation	dub=18:812121
-Мать моего сына (2022)	dub=20:272672,28:2384338
-Μινόρε (2024)	dub=30:53441,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784945.mp4	leg=30:301288,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797083.mp4
-ഭ്രമയുഗം (2024)	leg=30:301289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797110.mp4
-映画 ギヴン 海へ (2024)	dub=30:307264,30:307320,28:2385207,28:2385179	leg=30:301290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797136.mp4,28:2385165,28:2385160
-ரெட்ரோ (2025)	dub=28:2385223,28:2384413	leg=20:264041,28:2385163,28:2384937
-2025 MTV Video Music Awards	dub=18:1547322
-2035: Dimensão Proibida (2013)	dub=18:268940,20:152632,22:106804,26:106804,30:46529,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783352.mp4,28:1882233
-2036 Origem Desconhecida (2018)	dub=18:448916,20:258627,22:21274,26:21274,30:33334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779916.mp4,28:1882478
-2047 Visões da Morte	dub=22:340452,26:340452,30:1452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803069.mp4,28:1882295
-2067	dub=18:528085,22:386775,22:386774,26:386775,26:386774,30:35362,30:59740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780847.mp4,28:1881116	leg=30:59740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786039.mp4,28:1845844
-2067 (2020) (2020)	leg=20:153746
-2073	dub=22:375554,26:375554,30:253676	leg=30:253676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795810.mp4,28:2056682
+2001 Maníacos (2005)	dub=28:2335256
+2001: Uma Odisséia no Espaço (1968)	dub=22:185619,26:185619,30:35359,28:1880860,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780820.mp4
+2012 (2009)	dub=22:394474,22:19880,26:394474,26:19880,30:1454,28:1826558,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803098.mp4
+2019: O Ano da Extinção (2010)	dub=22:388440,22:388439,26:388440,26:388439,30:33338,30:309817,28:1856527,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779945.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800037.mp4
+Голосовой помощник (2025)	dub=22:408177,22:407879,26:408177,26:407879,30:36756,30:53441,28:2385223,28:2385218,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780942.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784945.mp4	leg=28:2385165,28:2385164
+2035: Dimensão Proibida (2013)	dub=22:106804,26:106804,30:46529,28:1882233,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783352.mp4
+2036 Origem Desconhecida (2018)	dub=22:21274,26:21274,30:33334,28:1882478,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779916.mp4
+2047: Visões da Morte (2014)	dub=22:340452,26:340452,30:1452,28:1882295,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803069.mp4
+2067 (2020)	dub=22:386775,22:386774,26:386775,26:386774,30:35362,30:59740,28:1881116,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780847.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786039.mp4	leg=28:1845844
+2073 (2024)	dub=22:375554,26:375554,30:253676,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795810.mp4	leg=28:2056682
 21 (2003)	dub=28:2416097
-21 Gramas	dub=18:470
-21 paraíso	dub=18:1036312
-2101	dub=18:499273
-2112	dub=18:173423
 22 (2000)	dub=28:2417901
-22 Balas	dub=18:37645,22:19882,26:19882,30:1458,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803129.mp4
-22 Contra a Terra	dub=22:403763,22:403762,26:403763,26:403762,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805963.mp4,28:1857682	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805912.mp4,28:2330652
-22 de Julho (2018)	dub=18:474354,20:2238,22:20888,26:20888,30:53788,30:22107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784783.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777699.mp4,28:1874849
-22 de Julho 4K (2018)	dub=22:189921,26:189921,30:53788,28:1854211
-22 Milhas (2018)	dub=18:347375,20:246338,22:19883,26:19883,30:1466,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803225.mp4,28:1873737
-22 Minutos	dub=18:271234
-220 Volts: Especial de Fim de Ano	dub=18:760163,28:1811136
+22 Balas	dub=22:19882,26:19882,30:1458,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803129.mp4
+22 Contra a Terra (2021)	dub=22:403763,22:403762,26:403763,26:403762,28:1857682,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805912.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805963.mp4	leg=28:2330652
+22 De Julho (2018)	dub=22:20888,26:20888,30:22107,28:1874849,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777699.mp4
+22 de Julho 4K (2018)	dub=22:189921,26:189921,30:53788,28:1854211,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784783.mp4
+22 Milhas (2018)	dub=22:19883,26:19883,30:1466,28:1873737,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803225.mp4
+220 Volts: Especial de Fim de Ano (2020)	dub=28:1811136
 23 (1998)	dub=28:2418480
-23 Walks	dub=28:1819961	leg=18:719266.mp4?lang=leg
-23 Walks (2020) (2020)	leg=20:153752
+23 Walks (2020)	dub=28:1819961
 23000 Vidas (2026)	dub=28:2361233
 24 (2016)	dub=28:2405597
-24 Horas com Gaspar (2023)	dub=18:1013240,20:239584,20:225705,22:252886,22:252885,26:252886,26:252885,30:1461,30:59730,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803161.mp4	leg=30:59730,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785977.mp4,28:1850400
-24 Horas de Amor Matogrosso e Mathias	dub=20:102057
-24 Horas de Fúria	dub=18:10844,22:311221,26:311221,30:22119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777217.mp4,28:1877317
-24 Horas para o Natal	dub=18:551701,28:1821000
+24 Horas com Gaspar (2023)	dub=22:252886,22:252885,26:252886,26:252885,30:1461,30:59730,28:1880685,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785977.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803161.mp4	leg=28:1850400
+24 Horas de Fúria (2006)	dub=22:311221,26:311221,30:22119,28:1877317,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777217.mp4
+24 Horas para o Natal (2018)	dub=28:1821000
 24 Horas Para Sobreviver (2011)	dub=28:1883456
-242310	dub=22:22526,26:22526,30:1472,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803256.mp4,28:1858300
+242310 (2002)	dub=22:22526,26:22526,30:1472,28:1858300,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803256.mp4
 25 (1977)	dub=28:2424762
 26 (2021)	dub=28:2399195
-27 Noites (2025)	dub=18:1327769,20:275363,22:348831,22:348830,26:348831,26:348830,30:53823,30:311076,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784601.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800713.mp4	leg=30:59725,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785943.mp4,28:1836732
-27 Noites 4K (2025)	dub=22:390546,22:353732,26:390546,26:353732,30:53823,30:311076,28:1853674
-28 Dias (2000)	dub=18:10468,20:2475,22:363858,22:363857,26:363858,26:363857,30:53675,30:59735,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784820.mp4,28:1808827	leg=30:59735,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786007.mp4,28:1839880
-28 Dias com o Alfa	dub=30:303141	leg=30:303141,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799162.mp4
-29	dub=22:392419,26:392419,30:311939,28:2419595	leg=30:311939,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800966.mp4
-2DIE4: 24 Horas no Limite (2026)	dub=18:1595223,20:307568,22:399225,26:399225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801880.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802030.mp4
-2DIE4: 24 Horas no Limite 4K (2026)	dub=22:399240,26:399240,28:2387464
-3 Corações	dub=18:283701
-3 Dias com Meu Pai	dub=18:629442,22:187883,22:187882,26:187883,26:187882,30:12196,30:59757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774891.mp4,28:1808145	leg=30:59757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786128.mp4,28:1848388
-3 Dias com Meu Pai (2019) (2019)	leg=20:153753
-3 Dias para Matar (2014)	dub=18:192102,22:134062,22:31412,26:134062,26:31412,30:1473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803289.mp4,28:1860010
-3 Faces (2018)	dub=18:517731
-3: Gênesis (2012)	dub=18:80280,20:254539,22:380590,22:380589,26:380590,26:380589,30:46561,30:290748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782963.mp4,28:1868011	leg=30:290748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796726.mp4,28:2329318
-3 Histórias de Amor	dub=22:129522,22:129515,26:129522,26:129515,30:22114,30:59748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777742.mp4,28:1817353	leg=30:59748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786068.mp4,28:1846586
+27 Noites (2025)	dub=22:348831,22:348830,26:348831,26:348830,30:12188,30:59725,28:1808492,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775004.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785943.mp4	leg=28:1836732
+27 Noites 4K (2025)	dub=22:390546,22:353732,26:390546,26:353732,30:53823,30:311076,28:1853674,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784601.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800713.mp4
+28 Dias (2000)	dub=22:363858,22:363857,26:363858,26:363857,30:53675,30:59735,28:1808827,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784820.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786007.mp4	leg=28:1839880
+28 Dias com o Alfa	dub=30:303141,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799162.mp4
+29 (2026)	dub=22:392419,26:392419,30:311939,28:2419595,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800966.mp4
+2DIE4 24 Horas no Limite	dub=22:399225,26:399225,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802030.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802180.mp4
+2DIE4: 24 Horas no Limite 4K (2026)	dub=22:399240,26:399240,28:2387464,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801880.mp4
+3 Dias com Meu Pai (2019)	dub=22:187883,22:187882,26:187883,26:187882,30:12196,30:59757,28:1808145,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774891.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786128.mp4	leg=28:1848388
+3 Dias para Matar (2014)	dub=22:134062,22:31412,26:134062,26:31412,30:1473,28:1860010,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803289.mp4
+3: Gênesis (2012)	dub=22:380590,22:380589,26:380590,26:380589,30:46561,30:290748,28:1868011,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782963.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796726.mp4	leg=28:2329318
+3 Histórias de Amor (2021)	dub=22:129522,22:129515,26:129522,26:129515,30:22114,30:59748,28:1817353,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777742.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786068.mp4	leg=28:1846586
 3 Histórias De Amor (2021) (1978)	dub=28:2386903
-3 Idiotas	dub=28:1811232	leg=18:20453.mp4?lang=leg
-3 Ninjas (1992)	dub=20:270742
-3 Ninjas - Aventura na Mega Mountain (1998)	dub=18:32302,20:270744
+3 Idiotas (2009)	dub=28:1811232
 3 Ninjas - Aventura na Mega Mountain (1998) (1998)	dub=28:2387715
-3 Ninjas Contra-Atacam (1994)	dub=18:18885,20:270745,22:322820,26:322820,30:12201,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774921.mp4,28:1863577
+3 Ninjas Contra Atacam (1992)	dub=22:322820,26:322820,30:12201,28:1863577,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774921.mp4
 3 Ninjas Contra-Atacam (1994) (1994)	dub=28:2387544
-3 Ninjas em Apuros (1995)	dub=18:40508,20:270743,28:1863947
-3 Obás de Xangô	dub=22:396029,26:396029,30:315426,30:315430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801553.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801440.mp4
-3 Pedidos	dub=18:416772,22:32250,26:32250,30:43440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782301.mp4,28:1874205
-3 Turcos e um Bebê	dub=18:308174,22:90717,26:90717,30:12206,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774981.mp4,28:1810936
-3 Vidas	dub=18:400041,28:1874337
-3 Working Days	dub=18:1365787,22:299629,26:299629,30:59762,28:1813471	leg=30:59762,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786155.mp4,28:1828038
-30 Anos Blues	dub=22:127450,26:127450,30:22127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777272.mp4,28:1891645
-30 Anos Congelada 3 Irmaos se Arrependem (2025)	dub=20:266887,30:302915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799184.mp4
-30 Dias de Noite 1	dub=22:21674,26:21674,30:46535,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783377.mp4,28:1868086
-30 Dias de Noite 2	dub=22:21675,26:21675,30:46550,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782904.mp4
-30 Dias de Noite 2: Dias Sombrios (2010)	dub=18:42941,20:152634,20:273973,22:388442,22:388441,26:388442,26:388441,30:309835,30:309818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800150.mp4	leg=30:309818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800069.mp4
-30 Dias de Noite (2007)	dub=18:4513,20:273972,28:1874766
-30 Minutos ou Menos (2011)	dub=18:62206,22:376737,22:376736,26:376737,26:376736,30:253761,30:253803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804772.mp4,28:2325190	leg=30:253803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795770.mp4,28:2325193
-30 Noites com a Minha Ex (2022)	dub=18:882040,22:185869,22:185868,26:185869,26:185868,30:12202,30:59767,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774957.mp4,28:1817371	leg=20:153749,30:59767,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786178.mp4,28:1832420
-30 Noites de Atividade Paranormal com a Filha dos Homens que Não Amavam as Mulheres	dub=18:157058
-30 Seconds To Mars - iTunes Festival (2013)	dub=20:64796
-300 (2007)	dub=18:1271,20:680.mkv,20:1878,22:387029,22:387028,26:387029,26:387028,30:1476,30:308815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803321.mp4	leg=30:308815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800143.mp4
-300: A Ascensão do Império (2014)	dub=18:53182,20:681.mkv,20:1879,22:387031,22:387030,26:387031,26:387030,30:1480,30:308816,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803353.mp4	leg=30:308816,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800178.mp4
-3000 Milhas para o Inferno (2001)	dub=20:258940,18:12138,22:370308,22:370307,26:370308,26:370307,30:1482,30:249195,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803386.mp4,28:1826936	leg=30:249195,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794587.mp4,28:1839324
-3022 (2019)	dub=18:640882,20:40568,22:77621,26:77621,30:59776,28:1883126	leg=18:640882.mp4?lang=leg,30:59776,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785822.mp4,28:1848890
-3022 (2019) (2019)	leg=20:153750
+3 Ninjas em Apuros (1995)	dub=28:1863947
+3 Obás de Xangô	dub=22:396029,26:396029,30:315426,30:315430,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801440.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801553.mp4
+3 Pedidos (2017)	dub=22:32250,26:32250,30:43440,28:1874205,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782301.mp4
+3 Turcos e um Bebê (2015)	dub=22:90717,26:90717,30:12206,28:1810936,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774981.mp4
+3 Vidas (2019)	dub=28:1874337
+3 Working Days (2024)	dub=22:299629,26:299629,30:59762,28:1813471,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786155.mp4	leg=28:1828038
+30 Anos Blues (2019)	dub=22:127450,26:127450,30:22127,28:1891645,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777272.mp4
+30 Anos Congelada 3 Irmaos se Arrependem	dub=30:302915,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799184.mp4
+30 Dias de Noite 1 (2010)	dub=22:21674,26:21674,30:46535,28:1868086,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783377.mp4
+30 Dias de Noite 2	dub=22:21675,26:21675,30:46550,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782904.mp4
+30 Dias de Noite 2 Dias Sombrios	dub=22:388442,22:388441,26:388442,26:388441,30:309818,30:309835,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800069.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800150.mp4
+30 Dias de Noite (2007)	dub=28:1874766
+30 Minutos ou Menos (2011)	dub=22:376737,22:376736,26:376737,26:376736,30:253761,30:253803,28:2325190,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795770.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804772.mp4	leg=28:2325193
+30 Noites com a Minha Ex (2022)	dub=22:185869,22:185868,26:185869,26:185868,30:12202,30:59767,28:1817371,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774957.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786178.mp4	leg=28:1832420
+300 (2007)	dub=22:387029,22:387028,26:387029,26:387028,30:1476,30:308815,28:1890125,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800143.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803321.mp4
+300: A Ascensão do Império (2014)	dub=22:387031,22:387030,26:387031,26:387030,30:1480,30:308816,28:1889932,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800178.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803353.mp4
+3000 Milhas para o Inferno (2001)	dub=22:370308,22:370307,26:370308,26:370307,30:1482,30:249195,28:1826936,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794587.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803386.mp4	leg=28:1839324
+3022 (2019)	dub=22:77621,26:77621,30:59776,28:1883126,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785822.mp4	leg=28:1848890
 303 Squadron (2018)	leg=28:2070836
-303 Squadron Legendado	leg=22:24160,26:24160,30:59772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785791.mp4
-3096 Dias de Cativeiro (2013)	dub=18:166666,20:267584,22:120646,26:120646,30:22123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777245.mp4,28:1814514
+303 Squadron Legendado	leg=22:24160,26:24160,30:59772,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785791.mp4
+3096 Dias de Cativeiro (2013)	dub=22:120646,26:120646,30:22123,28:1814514,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777245.mp4
 31 (2019)	dub=28:2393756
-31 Minutos: Natal Escaldante (2025)	dub=18:1237082,20:279232,22:353734,22:353733,26:353734,26:353733,30:144,30:59781,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795879.mp4,28:1887232	leg=30:59781,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785854.mp4,28:1838202
-316	dub=30:22132,30:59786,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777298.mp4	leg=30:59786,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785881.mp4
+31 Minutos: Natal Escaldante (2025)	dub=22:353734,22:353733,26:353734,26:353733,30:144,30:59781,28:1887232,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785854.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795879.mp4	leg=28:1838202
+316	dub=30:22132,30:59786,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777298.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785881.mp4
 32 (2018)	dub=28:2403265
 33 (2011)	dub=28:2412872
-33 Photos from the Ghetto	dub=22:364614,26:364614,30:59791	leg=30:59791,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785912.mp4,28:1839959
+33 Photos from the Ghetto (2025)	dub=22:364614,26:364614,30:59791,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785912.mp4	leg=28:1839959
 35 (2020)	dub=28:2401558
-36	dub=22:371841,22:371840,26:371841,26:371840,30:250813,30:250449,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795189.mp4,28:2053338	leg=30:250449,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795245.mp4,28:2053295
-36 Horas de Guerra	dub=18:646071,22:179779,22:179774,26:179779,26:179774,30:22137,30:59801,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777326.mp4,28:1889180	leg=30:59801,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785978.mp4,28:1842003
-36 Horas de Guerra (2021) (2021)	leg=20:153751
-シャンティ デイズ 365日、幸せな呼吸	leg=18:428219.mp4?lang=leg
-365 Dias (2020)	dub=18:664413,20:261115,22:285105,26:285105,30:41078,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781680.mp4,28:1817274
-365 Dias Finais (2022)	dub=18:829560,20:128843,22:169763,22:169746,26:169763,26:169746,30:41073,30:59796,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782017.mp4,28:1818243	leg=20:153754,30:59796,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785944.mp4,28:1829655
-365 Dias: Hoje (2022)	dub=20:239695,20:121138,22:159289,22:159286,26:159289,26:159286,30:53840,30:41087,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784682.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781721.mp4	leg=30:59805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786008.mp4,28:1836429
-365 Dias: Hoje 4K (2022)	dub=22:284532,26:284532,30:53840,28:1852621
-365 dni	dub=22:48159,26:48159,30:59815	leg=30:59815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786069.mp4,28:1831808
+36 (2004)	dub=22:371841,22:371840,26:371841,26:371840,30:250449,30:250813,28:2053338,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795189.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795245.mp4	leg=28:2053295
+36 Horas de Guerra (2021)	dub=22:179779,22:179774,26:179779,26:179774,30:22137,30:59801,28:1889180,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777326.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785978.mp4	leg=28:1842003
+365 Dias (2020)	dub=22:285105,26:285105,30:41078,28:1817274,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781680.mp4
+365 Dias Finais (2022)	dub=22:169763,22:169746,26:169763,26:169746,30:41073,30:59796,28:1818243,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782017.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785944.mp4	leg=28:1829655
+365 Dias: Hoje (2022)	dub=22:159289,22:159286,26:159289,26:159286,30:41087,30:59805,28:1811866,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781721.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786008.mp4	leg=28:1836429
+365 Dias: Hoje 4K (2022)	dub=22:284532,26:284532,30:53840,28:1852621,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784682.mp4
+365 dni (2020)	dub=22:48159,26:48159,30:59815,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786069.mp4	leg=28:1831808
 37 (2016)	dub=28:2393754
 38 (2006)	dub=28:2415216
 4/20 Massacre (2018)	dub=28:1860822
 4:44 - O Fim do Mundo (2012)	dub=22:405755,22:405754,26:405755,26:405754,28:1881486
-4: Apocalipse (2014)	dub=18:185341,20:254540,22:380592,22:380591,26:380592,26:380591,30:46575,30:290749,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783047.mp4,28:1873503	leg=30:290749,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796752.mp4,28:2328579
-4 Kings 2	dub=22:261671,26:261671,30:59825	leg=30:59825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786131.mp4
-4 Latas	dub=18:584427,22:26161,26:26161,30:12213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775023.mp4,28:1810291
-40	leg=18:1362651.mp4?lang=leg
-40 Acres	dub=22:340150,26:340150,30:59810,28:1883305	leg=30:59810,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786040.mp4,28:1835884
+4: Apocalipse (2014)	dub=22:380592,22:380591,26:380592,26:380591,30:46575,30:290749,28:1873503,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783047.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796752.mp4	leg=28:2328579
+4 Kings 2	dub=22:261671,26:261671,30:59825,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786131.mp4
+4 Latas (2019)	dub=22:26161,26:26161,30:12213,28:1810291,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775023.mp4
+40 Acres (2025)	dub=22:340150,26:340150,30:59810,28:1883305,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786040.mp4	leg=28:1835884
 40 Dias e 40 Noites (2002)	dub=28:1819697
-40 Dias e Noites	dub=18:145738
-40 Dias - O Milagre da Vida (2019)	dub=18:576071,22:88997,26:88997,30:22141,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777355.mp4,28:2070740
-40 días perdidos en la selva	dub=22:376731,22:376730,26:376731,26:376730,30:253800,30:254680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795685.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795940.mp4,28:2069202	leg=30:253804,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795799.mp4,28:2069187
-40 Dias Perdidos na Selva (2024)	dub=18:1279310
-400 Bullets	dub=18:788672,22:96009,26:96009,30:59830,28:1889418	leg=30:59830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786158.mp4,28:1834123
-400 Contra 1: A História do Comando Vermelho (2010)	dub=20:269452
-400 Contra 1 Uma Historia do Crime Organizado (2010)	dub=18:49821,22:114395,26:114395,30:37497,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781154.mp4,28:1876958
-400 Dias	dub=18:332502,28:1883217
+40 Dias O Milagre Da Vida (2019)	dub=22:88997,26:88997,30:22141,28:2070740,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777355.mp4
+40 días perdidos en la selva (2024)	dub=22:376731,22:376730,26:376731,26:376730,30:253800,30:253804,28:2069202,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795685.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795799.mp4	leg=28:2069187
+400 Bullets (2021)	dub=22:96009,26:96009,30:59830,28:1889418,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786158.mp4	leg=28:1834123
+400 Contra 1: Uma História do Crime Organizado (2010)	dub=22:114395,26:114395,30:37497,28:1876958,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781154.mp4
+400 Dias (2015)	dub=28:1883217
 404 สุขีนิรันดร์..Run Run (2024)	dub=28:2385203	leg=28:2384777
-407 : O Vôo das Trevas	dub=18:101419
-41ª DP - Inferno no Bronx (1981)	dub=18:23668
-418	dub=22:406562,26:406562	leg=18:1606527.mp4?lang=leg
-42 A História de uma Lenda	dub=18:109410,22:195369,26:195369,30:22146,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777380.mp4,28:1815136
-42 segundos (2022)	dub=20:240093,22:275475,22:275474,26:275475,26:275474,30:22150,30:59820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777401.mp4,28:1812726	leg=30:59820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786100.mp4,28:1843108
-43° à l’ombre	dub=22:394107,26:394107,30:313349	leg=30:313349,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800890.mp4
-438 Dias (2019) (2019)	leg=20:153756
-438 Dias (2022)	dub=18:582943,20:121108,22:157436,22:157418,26:157436,26:157418,30:22152,30:59835,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777424.mp4,28:1875740	leg=30:59835,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786181.mp4,28:1829901
-44 Minutos O Tiroteio de North Hollywood	dub=18:14842,22:395048,26:395048,30:314395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805235.mp4,28:1822304	leg=18:14842.mp4?lang=leg
-444 O Fim do Mundo	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084956.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084932.mp4
+418	dub=22:406562,26:406562,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3085733.mp4
+42: A História de uma Lenda (2013)	dub=22:195369,26:195369,30:22146,28:1815136,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777380.mp4
+42 Segundos (2022)	dub=22:275475,22:275474,26:275475,26:275474,30:22150,30:59820,28:1812726,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777401.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786100.mp4	leg=28:1843108
+43° à l’ombre	dub=22:394107,26:394107,30:313349,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800890.mp4
+438 Dias (2019)	dub=22:157436,22:157418,26:157436,26:157418,30:22152,30:59835,28:1875740,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777424.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786181.mp4	leg=28:1829901
+44 Minutos O Tiroteio de North Hollywood (2003)	dub=22:395048,26:395048,30:314395,28:1822304,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805235.mp4
+444 O Fim do Mundo	dub=http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3084932.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3084956.mp4
 45 Dias Sem Voce (2018)	dub=28:1819622
-45 do Segundo Tempo (2022)	dub=18:593890,20:145739,22:179760,26:179760,30:12215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775035.mp4,28:1812041
-465	dub=18:486352,28:1870705
+45 do Segundo Tempo (2022)	dub=22:179760,26:179760,30:12215,28:1812041,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775035.mp4
+465 (2017)	dub=28:1870705
 47 Meters Down Uncaged (2019)	leg=28:2070772
-47 Meters Down Uncaged Legendado	leg=22:30573,26:30573,30:59840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786208.mp4
-47 Ronins (2013)	dub=18:64686,20:2239,22:98397,26:98397,30:1484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802922.mp4,28:1856195
-48 Horas (1982)	dub=18:150,22:113047,22:100426,26:113047,26:100426,30:1488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802955.mp4,28:1858242
-48 Horas, Parte 2	dub=18:11595,22:100425,26:100425,28:1877007
-ది ప్యారడైజ్ 4K	dub=22:406229,26:406229
-4x100: Correndo por um Sonho (2021)	dub=18:838368,20:42674,22:114468,26:114468,28:1810671
-4x4	dub=18:575769,22:159962,26:159962,28:1873571
-5 American Handguns 5 American Kids: America Undercover	leg=18:288127.mp4?lang=leg
-5 Casas	dub=18:767379,22:358076,26:358076,30:37474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781020.mp4,28:1865197
-5 é o Número Perfeito	dub=18:571473
-50% (2011)	dub=18:40807,20:284266,22:397877,22:397876,26:397877,26:397876,30:12219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775051.mp4,28:1810369	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801815.mp4
-50 Aniversários Celebremos!	dub=22:372725,26:372725,30:251185,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795074.mp4,28:2054336
-50 First Dates Mexico	dub=22:35959,26:35959,30:59847	leg=30:59847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785786.mp4,28:1845821
-50 Km Por Hora (2024)	dub=18:1096804,20:248140,22:285141,22:285071,26:285141,26:285071,30:12210,30:59852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774996.mp4,28:1809744	leg=30:59852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785817.mp4,28:1843256
-50 Reais Naiara Azevedo part Maiara e Maraisa	dub=20:102058
-500 Dias com Ela (2009)	dub=18:19913,22:20482,26:20482,30:12223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775070.mp4,28:1818637
+47 Meters Down Uncaged Legendado	leg=22:30573,26:30573,30:59840,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786208.mp4
+47 Ronins (2013)	dub=22:98397,26:98397,30:1484,28:1856195,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802922.mp4
+48 Horas (1982)	dub=22:113047,22:100426,26:113047,26:100426,30:1488,28:1858242,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802955.mp4
+48 Horas, Parte 2 (1990)	dub=22:100425,26:100425,28:1877007
+ది ప్యారడైజ్ 4K	dub=22:406229,26:406229,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3085640.mp4
+4x100: Correndo por um Sonho (2021)	dub=22:114468,26:114468,28:1810671
+4x4 (2019)	dub=22:159962,26:159962,28:1873571
+5 Casas (2020)	dub=22:358076,26:358076,30:37474,28:1865197,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781020.mp4
+50% (2011)	dub=22:397877,22:397876,26:397877,26:397876,30:12219,28:1810369,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775051.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801815.mp4
+50 Aniversários: Celebremos! (2019)	dub=22:372725,26:372725,30:251185,28:2054336,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795074.mp4
+50 First Dates Mexico (2019)	dub=22:35959,26:35959,30:59847,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785786.mp4	leg=28:1845821
+50 Km Por Hora (2024)	dub=22:285141,22:285071,26:285141,26:285071,30:12210,30:59852,28:1809744,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774996.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785817.mp4	leg=28:1843256
+500 Dias com ela (2009)	dub=22:20482,26:20482,30:12223,28:1818637,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775070.mp4
 500 Dias de Escobar (2023)	dub=28:1867166
-5000 Cobertas (2022)	dub=18:1041419,20:155840,22:210198,22:210195,26:210198,26:210195,30:22160,30:59857,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777475.mp4,28:1812607	leg=30:59857,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785849.mp4,28:1844788
-53 Domingos (2026)	dub=18:1276704,20:292835,22:371507,22:371506,26:371507,26:371506,30:250077,30:250085,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794862.mp4,28:2052656	leg=30:250085,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795089.mp4,28:2052656
-537 Votos	leg=18:748911.mp4?lang=leg
-55 Passos (2018)	dub=18:445456,20:2240,22:30356,26:30356,30:22155,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777447.mp4,28:1814898
-57 Segundos (2023)	dub=18:937249,20:218808,22:241564,22:241563,26:241564,26:241563,30:35368,30:59862,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780463.mp4,28:1881124	leg=30:59862,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785878.mp4,28:1831846
+5000 Cobertas (2022)	dub=22:210198,22:210195,26:210198,26:210195,30:22160,30:59857,28:1812607,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777475.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785849.mp4	leg=28:1844788
+53 Domingos (2026)	dub=22:371507,22:371506,26:371507,26:371506,30:250077,30:250085,28:2052656,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794862.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795089.mp4	leg=28:2052656
+55 Passos (2018)	dub=22:30356,26:30356,30:22155,28:1814898,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777447.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3619609.mp4
+57 Segundos (2023)	dub=22:241564,22:241563,26:241564,26:241563,30:35368,30:59862,28:1881124,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780463.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785878.mp4	leg=28:1831846
 5lbs of Pressure (2024)	dub=28:1878541
-6 Balas (2012)	dub=18:127521,28:1859027
-6 Balões	dub=18:500634,22:300618,22:300617,26:300618,26:300617,30:22165,30:59867,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777501.mp4,28:1814244	leg=30:59867,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785913.mp4,28:1850240
-6 Dias (2017)	dub=18:347984,28:1876549
-6 Hours Away (2025)	dub=18:1273783
-60 Dates in 6 Months	dub=18:1663007
-60 Minutos (2024)	dub=18:1212073,20:218813,22:241783,22:241782,26:241783,26:241782,30:53850,30:1497,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784765.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803048.mp4	leg=30:59877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785981.mp4,28:1835254
-60 Minutos 4K (2024)	dub=22:246539,26:246539,30:53850,28:1852353
-60 Minutos para Morrer (2017)	dub=18:449664,20:152637,22:21676,26:21676,30:46566,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782990.mp4,28:2387012,28:1857010
-60 Segundos (2000)	dub=18:9679,20:248459,22:161945,26:161945,30:1496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803018.mp4,28:1879727
-64	dub=18:1202947
-65: Ameaça Pré-Histórica (2023)	dub=18:700391,20:239263,20:151176,22:191141,22:191140,26:191141,26:191140,30:53877,30:35370,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784997.mp4	leg=30:59887,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786045.mp4,28:1836432
-65: Ameaça Pré-Histórica (2023) (2023)	leg=20:153755
-65: Ameaça Pré-Histórica 4K (2023)	dub=22:191443,26:191443,30:53877,28:1854581
-684 Unidade de Combate	dub=18:19644,22:358078,22:358077,26:358078,26:358077,30:1492,30:59881,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802987.mp4,28:1858968	leg=30:59881,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786012.mp4,28:1839028
+6 Balas (2012)	dub=28:1859027
+6 Balões (2018)	dub=22:300618,22:300617,26:300618,26:300617,30:22165,30:59867,28:1814244,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777501.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785913.mp4	leg=28:1850240
+6 Dias (2017)	dub=28:1876549
+60 Minutos (2024)	dub=22:241783,22:241782,26:241783,26:241782,30:1497,30:59877,28:1876829,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785981.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803048.mp4	leg=28:1835254
+60 Minutos 4K (2024)	dub=22:246539,26:246539,30:53850,28:1852353,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784765.mp4
+60 Minutos para Morrer (2017)	dub=22:21676,26:21676,30:46566,28:2387012,28:1857010,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782990.mp4
+60 Segundos (2000)	dub=22:161945,26:161945,30:1496,28:1879727,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803018.mp4
+65: Ameaça Pré-Histórica (2023)	dub=22:191141,22:191140,26:191141,26:191140,30:35370,30:59887,28:1880471,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780493.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786045.mp4	leg=28:1836432
+65: Ameaça Pré-Histórica 4K (2023)	dub=22:191443,26:191443,30:53877,28:1854581,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784997.mp4
+684: Unidade de Combate (2003)	dub=22:358078,22:358077,26:358078,26:358077,30:1492,30:59881,28:1858968,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786012.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802987.mp4	leg=28:1839028
 7:07 (2018)	dub=28:2404071
-7 Anos	dub=22:391933,22:391932,26:391933,26:391932,30:311838,30:311846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800532.mp4	leg=30:311846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800777.mp4
+7 Anos	dub=22:391933,22:391932,26:391933,26:391932,30:311838,30:311846,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800532.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800777.mp4
 7 Anos (2016) (2016)	dub=28:2386743
-7 Denúncias: As Consequências do Caso COVID-19 (2020)	dub=18:868713,20:42731,22:62497,26:62497,28:1867015
-7 Desejos (2017)	dub=18:440597,20:152638,22:24928,26:24928,30:46571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783019.mp4,28:1855357
-7 DIAS ALGEMADA COM UM CALL BOY	dub=30:301847
-7 Dias com Você (2021)	dub=18:821046,22:191484,22:191483,26:191484,26:191483,30:41088,30:59872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781745.mp4,28:1818362	leg=20:153757,30:59872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785945.mp4,28:1832604
-7 Dias em Entebbe (2018)	dub=18:433627,20:2241.mkv,22:405757,22:405756,26:405757,26:405756,30:43441,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782332.mp4,28:1879734	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084940.mp4
-7 Dias para Vegas (2019)	dub=18:619798,20:159600,22:216966,22:216965,26:216966,26:216965,30:12227,30:59892,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775122.mp4,28:1809579	leg=30:59892,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786075.mp4,28:1848537
-7 Guardians of the Tomb	dub=18:409582
+7 Denuncias: As Consequencias do Caso COVID-19 (2020)	dub=22:62497,26:62497,28:1867015
+7 Desejos (2017)	dub=22:24928,26:24928,30:46571,28:1855357,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783019.mp4
+7 DIAS ALGEMADA COM UM CALL BOY	dub=30:301847,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797621.mp4
+7 Dias com Você (2021)	dub=22:191484,22:191483,26:191484,26:191483,30:41088,30:59872,28:1818362,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781745.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785945.mp4	leg=28:1832604
+7 Dias em Entebbe (2018)	dub=22:405757,22:405756,26:405757,26:405756,30:43441,28:1879734,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782332.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3084940.mp4
+7 Dias para Vegas (2019)	dub=22:216966,22:216965,26:216966,26:216965,30:12227,30:59892,28:1809579,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775122.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786075.mp4	leg=28:1848537
 7 Homens Sem Destino (1956)	dub=28:2425808
-7 Minutos na Escuridão (2018)	dub=18:500535,20:152639
-7 Mulheres e Um Mistério (2021)	dub=18:890541,20:146989,22:182897,22:182883,26:182897,26:182883,30:12231,30:59911,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775150.mp4,28:1884193	leg=30:59911,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786190.mp4,28:1831856
-7 Mulheres e Um Mistério (2021) (2021)	leg=20:153758
-7 Piano Sketches	dub=22:388145,26:388145,30:309516	leg=30:309516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800131.mp4
+7 Mulheres e Um Mistério (2021)	dub=22:182897,22:182883,26:182897,26:182883,30:12231,30:59911,28:1884193,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775150.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786190.mp4	leg=28:1831856
+7 Piano Sketches	dub=22:388145,26:388145,30:309516,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800131.mp4
 7 Pistolas para os MacGregor (1966)	dub=28:2424760
-7 Prisioneiros (2021)	dub=18:785538,20:74558,22:137636,26:137636,30:53896,30:22174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785031.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777552.mp4,28:1876750
-7 Prisioneiros 4K (2021)	dub=22:188329,26:188329,30:53896,28:1853167
-7 Segundos	dub=18:9721,22:381937,22:381936,26:381937,26:381936,30:1500,30:300970,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803079.mp4,28:1879105	leg=30:300970,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796799.mp4,28:2330567
-7 Verões	dub=18:671084,22:348132,22:348131,26:348132,26:348131,30:12236,30:59897,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775189.mp4,28:1808474	leg=30:59897,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786105.mp4,28:1836486
+7 Prisioneiros (2021)	dub=22:137636,26:137636,30:22174,28:1876750,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777552.mp4
+7 Prisioneiros 4K (2021)	dub=22:188329,26:188329,30:53896,28:1853167,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785031.mp4
+7 Segundos (2005)	dub=22:381937,22:381936,26:381937,26:381936,30:1500,30:300970,28:1879105,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796799.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803079.mp4	leg=28:2330567
+7 Verões (2020)	dub=22:348132,22:348131,26:348132,26:348131,30:12236,30:59897,28:1808474,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775189.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786105.mp4	leg=28:1836486
 7 Years Keeping (2016)	dub=28:2346627
 70 Anos Esta Noite (2021)	dub=22:144899,26:144899,28:1866317
-70 é Apenas um Número (2021)	dub=18:758213,20:262793,22:325907,22:325906,26:325907,26:325906,30:12240,30:59906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775221.mp4,28:1809483	leg=30:59906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786162.mp4,28:1832978
-71: No Meio do Fogo	leg=18:51200.mp4?lang=leg
-72 Horas (2010)	dub=18:43539,22:20889,26:20889,30:22169,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777526.mp4,28:1874086
-72 Horas Depois	dub=18:754219,22:129516,22:129512,26:129516,26:129512,30:1504,30:59901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803108.mp4	leg=30:59901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786137.mp4,28:1827742
-72 Horas Depois (2020) (2020)	leg=20:153759
-72 Horas em Miami (2026)	dub=18:949838,20:303825,22:388471,22:388470,26:388471,26:388470,30:309851,30:309840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800249.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800120.mp4	leg=30:309842,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800481.mp4
-72 Horas em Miami 4K	dub=22:388520,26:388520,30:309851
+70 é Apenas um Número (2021)	dub=22:325907,22:325906,26:325907,26:325906,30:12240,30:59906,28:1809483,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775221.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786162.mp4	leg=28:1832978
+72 Horas (2010)	dub=22:20889,26:20889,30:22169,28:1874086,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777526.mp4
+72 Horas Depois (2020)	dub=22:129516,22:129512,26:129516,26:129512,30:1504,30:59901,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786137.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803108.mp4	leg=28:1827742
+72 Horas em Miami	dub=22:388471,22:388470,26:388471,26:388470,30:309840,30:309842,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800120.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800424.mp4
+72 Horas em Miami 4K	dub=22:388520,26:388520,30:309851,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800249.mp4
 72 Horas em Miami 4K (2026) (2026)	dub=28:2387737
-75 días	dub=18:679894,22:343553,22:343552,26:343553,26:343552,30:22179,30:59915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777579.mp4,28:1874895	leg=30:59915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786216.mp4,28:1828163
-7500 (2019)	dub=18:509585,22:48160,26:48160,30:22183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777223.mp4,28:1871796
-78 Dias	dub=22:393870,26:393870,30:313350	leg=30:313350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800921.mp4
-7th & Union	dub=18:845887,22:163272,22:163269,26:163272,26:163269,30:22188,30:59925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777250.mp4,28:1813896	leg=30:59925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785860.mp4,28:1832288
-8/1 – A Democracia Resiste (2024)	dub=18:1226964,20:252428,22:239811,22:239810,26:239811,26:239810,28:2385190	leg=28:2385157
-8 Mil Metros e 7 Meses	dub=30:59920	leg=30:59920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785829.mp4
-8 Mile Rua das Ilusões	dub=18:65,22:360846,22:360845,26:360846,26:360845,30:22190,30:59930,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777280.mp4,28:1886899	leg=30:59930,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785887.mp4,28:1839517
-8 Mulheres e 1 Segredo	dub=22:20483,26:20483,30:12243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775257.mp4,28:1878493
-8 Presidentes 1 Juramento: A História de um Tempo Presente (2021)	dub=18:896559,20:128725,22:159969,26:159969,28:1865687
-8 Segundos	dub=18:18069,22:358080,22:358079,26:358080,26:358079,30:22193,30:59939,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777308.mp4,28:1891255	leg=30:59939,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785954.mp4,28:1839005
-80 For Brady: Quatro Amigas e Uma Paixão (2023)	dub=18:942922,20:151171,22:188900,22:188899,26:188900,26:188899,30:53906,30:12247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784607.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774859.mp4	leg=30:59935,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785923.mp4,28:1828859
-80 for Brady: Quatro Amigas e uma Paixão 4K (2023)	dub=22:194164,26:194164,30:53906,28:1852274
-800 balas	dub=18:37748
-85 South Ghetto Legends	dub=22:246154,26:246154,30:59961,28:1808957	leg=18:1134203.mp4?lang=leg,30:59961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786047.mp4
-88	dub=22:400029,22:400028,26:400029,26:400028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802456.mp4,28:2387235	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802308.mp4
-8mm 2 Oito Milímetros 2	dub=18:7295,22:275422,26:275422,30:1508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803138.mp4,28:1885572
-8mm: Oito Milímetros (1999)	dub=18:8224,20:287454,22:279168,26:279168,30:43444,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782361.mp4,28:1885460
-9: A Salvação (2009)	dub=18:12244,20:152640,22:317445,22:317444,26:317445,26:317444,30:11869,30:59971,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774799.mp4,28:1822757	leg=30:59971,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786110.mp4,28:1843443
-9 Dias Acordado (2020)	dub=18:683020,20:121131,22:145356,22:145346,26:145356,26:145346,30:22197,30:59956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777336.mp4,28:1814022	leg=30:59956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786016.mp4,28:1829825
-9 Dias Acordado (2020) (2020)	leg=20:153760
-9º Pelotão	dub=18:14097,22:96837,26:96837,30:22213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777432.mp4,28:1890115
-9 Satra A Lenda do Muay Thai	dub=22:162006,22:161992,26:162006,26:161992,30:33343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779978.mp4,28:1856393
-9 ½ Semanas de Amor	dub=18:10068,22:163378,26:163378,30:22209,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777406.mp4,28:1818658
-9 Windows (2024)	dub=18:1355581
-90 Decibéis	dub=18:1363231,22:407409,26:407409
-90 Decibéis 4K	dub=22:407426,26:407426
-90 Minutos (2022) (2022)	leg=20:153761
-90 Minutos (2023)	dub=18:865371,20:146797,22:182881,22:182878,26:182881,26:182878,30:43449,30:59966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782389.mp4,28:1873220	leg=30:59966,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786077.mp4,28:1849065
-90 Minutos no Paraíso (2015)	dub=18:343795,20:2242.mkv,22:110739,26:110739,30:40639,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805324.mp4,28:1814913
-96 Minutes	dub=18:89326,22:365055,26:365055,30:99934	leg=30:99934,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794057.mp4
+75 días (2022)	dub=22:343553,22:343552,26:343553,26:343552,30:22179,30:59915,28:1874895,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777579.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786216.mp4	leg=28:1828163
+7500 (2019)	dub=22:48160,26:48160,30:22183,28:1871796,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777223.mp4
+78 Dias	dub=22:393870,26:393870,30:313350,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800921.mp4
+7th & Union (2021)	dub=22:163272,22:163269,26:163272,26:163269,30:22188,30:59925,28:1813896,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777250.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785860.mp4	leg=28:1832288
+8/1 – A Democracia Resiste (2024)	dub=22:239811,22:239810,26:239811,26:239810,28:2385190	leg=28:2385157
+8 Mil Metros e 7 Meses	dub=30:59920,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785829.mp4
+8 Mile: Rua das Ilusões (2002)	dub=22:360846,22:360845,26:360846,26:360845,30:22190,30:59930,28:1886899,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777280.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785887.mp4	leg=28:1839517
+8 Mulheres e 1 Segredo (2018)	dub=22:20483,26:20483,30:12243,28:1878493,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775257.mp4
+8 Presidentes 1 Juramento: A História de um Tempo Presente (2021)	dub=22:159969,26:159969,28:1865687
+8 Segundos (1994)	dub=22:358080,22:358079,26:358080,26:358079,30:22193,30:59939,28:1891255,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777308.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785954.mp4	leg=28:1839005
+80 For Brady: Quatro Amigas e Uma Paixão (2023)	dub=22:188900,22:188899,26:188900,26:188899,30:12247,30:59935,28:1809246,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774859.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785923.mp4	leg=28:1828859
+80 for Brady: Quatro Amigas e uma Paixão 4K (2023)	dub=22:194164,26:194164,30:53906,28:1852274,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784607.mp4
+85 South Ghetto Legends (2023)	dub=22:246154,26:246154,30:59961,28:1808957,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786047.mp4
+88 (2015)	dub=22:400029,22:400028,26:400029,26:400028,28:2387235,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802308.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802456.mp4
+8mm 2: Oito Milímetros 2 (2005)	dub=22:275422,26:275422,30:1508,28:1885572,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803138.mp4
+8mm: Oito Milímetros (1999)	dub=22:279168,26:279168,30:43444,28:1885460,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782361.mp4
+9: A Salvação (2009)	dub=22:317445,22:317444,26:317445,26:317444,30:11869,30:59971,28:1822757,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774799.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786110.mp4	leg=28:1843443
+9 Dias Acordado (2020)	dub=22:145356,22:145346,26:145356,26:145346,30:22197,30:59956,28:1814022,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777336.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786016.mp4	leg=28:1829825
+9º Pelotão (2005)	dub=22:96837,26:96837,30:22213,28:1890115,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777432.mp4
+9 Satra: A Lenda do Muay Thai (2018)	dub=22:162006,22:161992,26:162006,26:161992,30:33343,28:1856393,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779978.mp4
+9 ½ Semanas de Amor (1986)	dub=22:163378,26:163378,30:22209,28:1818658,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777406.mp4
+90 Decibéis	dub=22:407409,26:407409,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3364952.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3364972.mp4
+90 Decibéis 4K	dub=22:407426,26:407426,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3365030.mp4
+90 Minutos (2022)	dub=22:182881,22:182878,26:182881,26:182878,30:43449,30:59966,28:1873220,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782389.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786077.mp4	leg=28:1849065
+90 Minutos no Paraíso (2015)	dub=22:110739,26:110739,30:40639,28:1814913,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805324.mp4
+96 Minutes	dub=22:365055,26:365055,30:99934,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794057.mp4
 96 Minutes - 2025	dub=28:1860850	leg=28:1840024
-96 minutos (2011)	dub=18:1271895,28:2367542
+96 Minutos (2025)	dub=28:2367542
 99 Cancoes (2021)	dub=28:1888450
 99 Homes (2015)	dub=28:1815750
-99 Luas de Paixão	dub=22:388034,26:388034,30:309517	leg=30:309517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800166.mp4
-999	dub=18:209035,28:1877944
-9mm O Preço da Vingança	dub=18:10084,22:347275,26:347275,30:1512,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803170.mp4,28:1878413
+99 Luas de Paixão	dub=22:388034,26:388034,30:309517,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800166.mp4
+999 (2010)	dub=28:1877944
+9mm: O Preço da Vingança (2006)	dub=22:347275,26:347275,30:1512,28:1878413,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803170.mp4
+A 100 Passos De Um Sonho (2014)	dub=22:95978,26:95978,30:22219,28:1810845,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777484.mp4
+A 13ª Emenda (2016)	dub=28:1865081
+A 13o Emenda	dub=22:20890,26:20890,30:22204,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777361.mp4
+A 14 Emenda (2026)	dub=22:407568,22:407567,26:407568,26:407567,28:2427168,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3364953.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3618328.mp4
 A 2º Guerra Mundial Vista do Espaço (2012)	dub=22:342850,26:342850,28:1890082
-A 5a Onda (2016)	dub=22:21275,26:21275,30:33329,28:1826721
-1918 – A Batalha de Kruty	dub=18:511619,22:44597,26:44597,30:22089,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777448.mp4,28:2385228
-1492 - A Conquista do Paraíso	dub=18:1492
-81 – A Democracia Resiste	dub=30:59951	leg=30:59951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785987.mp4
+A 200 Metros (2020)	dub=28:1826116
+A 3ª Lei de Newton	dub=22:403282,26:403282,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802657.mp4
+A 5ª Vítima (2021)	dub=22:368180,22:368179,26:368180,26:368179,30:98943,30:99223,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794368.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794643.mp4	leg=28:1840568
+A 5a Onda (2016)	dub=22:21275,26:21275,30:33329,28:1826721,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780315.mp4
+A 99A PROVA DE UM AMOR SUPERADO	dub=30:301649,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797635.mp4
+A Águia da Legião Perdida (2011)	dub=22:335747,26:335747,30:23250,28:1827030,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777905.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3621291.mp4
+À Altura (2025)	dub=22:320747,22:320746,26:320747,26:320746,30:33288,30:96411,28:1813975,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780020.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794176.mp4	leg=28:1834001
+A Árvore da Vida (1957)	dub=22:100939,26:100939,30:22229,28:2424730,28:1855109,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777560.mp4
+A Árvore dos Desejos (2020)	dub=22:90718,26:90718,30:8539,28:1824138,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774115.mp4
+A Árvore Que Chorava Sangue (2023)	dub=22:377093,22:377092,26:377093,26:377092,30:254225,30:254238,28:2323988,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795632.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795923.mp4	leg=28:2323638
+À Beira da Extinção (2021)	dub=22:258308,22:258307,26:258308,26:258307,30:36751,30:96416,28:1881933,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780910.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794203.mp4
+À Beira Do Abismo (2017)	dub=28:2405607,28:1863822
+À Beira do Colapso (2025)	dub=22:407878,22:407824,26:407878,26:407824,28:2402468,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3365063.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3365086.mp4
+À Caça do Monstro	dub=22:358082,22:358081,26:358082,26:358081,30:52749,30:96419,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784589.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794234.mp4
+A Época Mais Maravilhosa Do Ano (2008)	dub=22:31574,26:31574,30:23260,28:1820862,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777545.mp4
+À Espera da Chuva	dub=22:397879,22:397878,26:397879,26:397878,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801598.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801958.mp4
 À Espera da Chuva (2017) (2017)	dub=28:2387769
-A (Ex)periência do Amor (2023)	dub=22:338666,26:338666,30:59981,28:1820075	leg=28:1841832
+À Espera da Morte (2025)	dub=22:371184,22:371183,26:371184,26:371183,30:250105,30:250114,28:2052484,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794882.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795216.mp4	leg=28:2052468
+À Espera Do Amanhã (2019)	dub=22:112443,26:112443,30:33292,28:2070744,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780049.mp4
+À Espreita (2023)	dub=22:216033,22:216032,26:216033,26:216032,30:37234,30:96424,28:1889068,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781143.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794259.mp4	leg=28:1834117
+À Espreita do Mal (2019)	dub=22:380504,22:380503,26:380504,26:380503,30:1574,30:290793,28:1885788,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796732.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803424.mp4	leg=28:2328539
+A (Ex)periência do Amor (2023)	dub=22:338666,26:338666,30:59981,28:1820075,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786164.mp4	leg=28:1841832
 (A) Fronteira (2007) (2020)	dub=28:2387846
-32 – A Guerra Civil	dub=22:386210,26:386210,30:308401,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799901.mp4
+À Meia Noite Levarei Sua Alma (1964)	dub=22:370313,26:370313,30:249252,28:1855912,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794940.mp4
 À Moda Antiga (2014) - 0	dub=28:2387495
-31 - A Morte é a Única Saída (2016)	dub=18:284564,20:152635,22:388444,22:388443,26:388444,26:388443,30:309836,30:309819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800185.mp4,28:1871195	leg=30:309819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800103.mp4
-À Procura de Harry: A Arte por Trás da Magia 4K (2026)	dub=22:372950,26:372950,30:251180,28:2054322
+À Paisana (2025)	dub=22:370441,22:370440,26:370441,26:370440,30:249191,30:249239,28:1878158,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794589.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794902.mp4	leg=28:1838989
+À Primeira Vista (2015)	dub=22:138849,26:138849,30:33306,28:2386961,28:1816667,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780131.mp4
+À Procura (2014)	dub=22:134099,26:134099,30:33297,28:1873727,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780076.mp4
+À Procura da Liberdade (2014)	dub=28:1888611
+À Procura da Perfeição (2023)	dub=22:310414,22:310413,26:310414,26:310413,30:33302,30:96429,28:1886777,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780102.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794289.mp4	leg=28:1845124
+À Procura da Vingança (2007)	dub=22:103967,26:103967,30:35354,28:1891041,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780765.mp4
+À Procura de Anne Frank (2021)	dub=22:347648,22:347647,26:347648,26:347647,30:11842,30:96435,28:1875315,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774598.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794321.mp4	leg=28:1836934
+À Procura de Harry: A Arte por Trás da Magia (2026)	dub=22:373366,22:372951,26:373366,26:372951,30:251257,30:251711,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795281.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796483.mp4	leg=28:2055409
+À Procura de Harry: A Arte por Trás da Magia 4K (2026)	dub=22:372950,26:372950,30:251180,28:2054322,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795047.mp4
+À Procura de Mr. Goodbar (1977)	dub=28:2424829
+À Prova de Morte (2007)	dub=22:337575,26:337575,30:8271,28:1874209,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804713.mp4
+À Queima-Roupa (1967)	dub=22:401489,22:401488,26:401489,26:401488,30:1738,28:2424722,28:1874161,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802354.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803067.mp4
 À Queima Roupa 2 (1997)	dub=28:2419362
+À Segunda Vista (2021)	dub=22:111582,26:111582,30:21002,28:1819088,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777321.mp4
+À Solta: Amor em Fuga (2024)	dub=22:287356,22:287355,26:287356,26:287355,30:96440,28:1864596,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794354.mp4	leg=28:1846487
+À Sombra de um Disfarce (1993)	dub=22:117064,26:117064,30:8299,28:1876980,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805065.mp4
+À Todo Vapor! Destino: Astúrias (2021)	dub=22:160613,22:160612,26:160613,26:160612,30:21005,28:1862390,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777347.mp4
+A Última Aposta (2007)	dub=22:319872,22:319843,26:319872,26:319843,30:21110,30:62744,28:1878660,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777254.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786884.mp4	leg=28:1848231
+A Última Aventura: Nos Bastidores de Stranger Things 5 (2026)	dub=22:362584,22:362583,26:362584,26:362583,30:53446,30:62740,28:1839692,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786851.mp4	leg=28:1839692
 A Última Bala (2012) (2012)	dub=28:2387228
-A Última Casa 4K (2026)	dub=22:392418,26:392418,30:311926,28:2388027
-A Última Coisa que Ele Queria 4K (2020)	dub=22:46132,26:46132,30:54330,28:1851609
-A Última Fonte 4K (2023)	dub=22:202581,26:202581,30:54332,28:1852189
+A Última Caçada (2022)	dub=22:285143,22:285142,26:285143,26:285142,30:34897,30:62754,28:1890597,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780605.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786532.mp4	leg=28:1831431
+A Última Carta de Amor (2021)	dub=22:138851,22:113041,26:138851,26:113041,30:23264,30:62749,28:1817026,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777584.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786499.mp4	leg=28:1828853
+A Última Cartada (2006)	dub=22:105226,26:105226,30:1809,28:1879806,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803251.mp4
+A Última Casa (2009)	dub=22:391616,22:391613,26:391616,26:391613,30:47457,30:311742,28:1874043,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783430.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800683.mp4
+A Última Casa 4K (2026)	dub=22:392418,26:392418,30:311926,28:2388027,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800613.mp4
+A Última Casa da Rua (2012)	dub=22:161955,26:161955,30:47452,28:1869996,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783400.mp4
+A Última Ceia (2025)	dub=22:376099,22:376098,26:376099,26:376098,30:23102,30:253697,28:2068691,28:1819542,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777775.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795491.mp4	leg=28:2069173
+A Última Cena (2023)	dub=22:390340,22:390339,26:390340,26:390339,30:311007,30:311013,28:2343773,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800501.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800621.mp4
+A Última Chamada (2020)	dub=22:357553,22:357552,26:357553,26:357552,30:23269,30:62759,28:2387129,28:1817682,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777610.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786564.mp4	leg=28:2386661,28:1829349
+A Última Coisa que Ele Queria (2020)	dub=22:36643,26:36643,30:23278,28:1873520,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777764.mp4
+A Última Coisa que Ele Queria 4K (2020)	dub=22:46132,26:46132,30:54330,28:1851609,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784834.mp4
+A Última Coisa que Mary Viu (2021)	dub=22:178850,22:178847,26:178850,26:178847,30:47462,30:62764,28:1873385,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783460.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786591.mp4	leg=28:1844737
+A Última Cova (2018)	dub=22:198694,26:198694,30:37598,28:1891412,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780976.mp4
+A Última Escapada (2020)	dub=22:106811,26:106811,30:23292,28:1818753,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777851.mp4
+A Última Esperança da Terra (2022)	dub=22:318586,22:318585,26:318586,26:318585,30:1818,30:62769,28:1880775,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786617.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803349.mp4	leg=28:1842380
+A Última Esperança Soviética (2021)	dub=22:236312,22:236308,26:236312,26:236308,30:36830,30:62784,28:1889732,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781042.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786687.mp4	leg=28:1834207
+A Última Exorcista (2020)	dub=22:146825,22:146822,26:146825,26:146822,30:47466,30:62774,28:1867836,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783492.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786640.mp4	leg=28:1831304
+A Última Fagulha de Esperança (2023)	dub=22:378021,22:378020,26:378021,26:378020,30:254585,30:254641,28:2325256,28:2325225,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795610.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795990.mp4	leg=28:2325225
+A Última Festa (2023)	dub=22:195634,26:195634,30:41271,28:1818888,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781709.mp4
+A Última Festa de Solteiro (1984)	dub=22:328224,22:328223,26:328224,26:328223,30:12796,30:62779,28:1808214,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775343.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786661.mp4	leg=28:1834950
+A Última Fonte (2023)	dub=22:201999,22:201995,26:201999,26:201995,30:21113,30:62795,28:1884968,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777281.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786773.mp4	leg=28:1832228
+A Última Fonte 4K (2023)	dub=22:202581,26:202581,30:54332,28:1852189,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784864.mp4
+A Última Fonte Escritos das Sombras	dub=22:288564,26:288564,30:62789,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786716.mp4
+A Última Fortaleza (2001)	dub=22:110806,26:110806,30:1817,28:1859864,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803317.mp4
+A Última Fronteira do Oeste (2020)	dub=22:212419,22:212418,26:212419,26:212418,30:34898,30:62794,28:1814086,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780633.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786745.mp4	leg=28:1848314
+A Última Gargalhada (1924)	dub=22:30364,26:30364,30:12799,28:2387905,28:1810904,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775370.mp4
 A Última Gravação (2019)	dub=28:2381110
-A Última Missão 4K (2025)	dub=22:338546,26:338546,30:54338,28:1851913
+A Última Invocação (2023)	dub=22:299284,22:299283,26:299284,26:299283,30:47471,30:62805,28:1868544,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783112.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786828.mp4	leg=28:1835345
+A Última Jornada (2017)	dub=22:77608,22:20926,26:77608,26:20926,30:23098,28:2387660,28:1880703,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777760.mp4
+A Última Jornada de Paul W.R. (2021)	dub=22:343229,22:343228,26:343229,26:343228,30:35477,30:62809,28:1880520,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780868.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786858.mp4	leg=28:1827793
+A Última Linha de Defesa (2020)	dub=22:347102,22:250654,26:347102,26:250654,30:36825,30:62814,28:1888950,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781010.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786887.mp4	leg=28:1848123
+A Última Missão (2025)	dub=22:338423,22:338422,26:338423,26:338422,30:1821,30:62825,28:1878417,28:1858500,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786534.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796836.mp4	leg=28:1845855,28:1835963
+A Última Missão 4K (2025)	dub=22:338546,26:338546,30:54338,28:1851913,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784891.mp4
+A Última Noite (2006)	dub=22:359205,22:359204,26:359205,26:359204,30:252,30:62819,28:1887308,28:1880793,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786501.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795641.mp4	leg=28:1850896,28:1839002
+A Última Noite de Bóris Grushenko (1975)	dub=22:376750,22:376749,26:376750,26:376749,30:253782,30:253810,28:2325252,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795581.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795602.mp4	leg=28:2323962
+A Última Noite em Pacerville	dub=22:259327,22:259326,26:259327,26:259326,30:47480,30:62845,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783160.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786647.mp4
+A Última Onça Negra (2024)	dub=22:295380,22:295379,26:295380,26:295379,30:1825,30:62830,28:1825597,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786570.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802913.mp4	leg=28:1843193
+A Última Parada no Arizona (2024)	dub=22:291877,22:291876,26:291877,26:291876,30:21122,30:62835,28:1877426,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777492.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786599.mp4
+A Última Parada No Condado De Yuma (2024)	dub=22:261673,26:261673,30:62840,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786624.mp4	leg=28:1828032
+A Última Peça	dub=22:397886,26:397886,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801985.mp4
 A Última Peça (2019) (2019)	dub=28:2388038
-A Última Refeição 4K	dub=22:405258,26:405258
-A Última Semana de Jesus 4K	dub=22:406114,26:406114
+A Última Primavera (2024)	dub=22:340261,22:340260,26:340261,26:340260,30:37608,30:62851,28:1812470,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781037.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786671.mp4	leg=28:1834922
+A Última Profecia (2002)	dub=22:129517,26:129517,30:47476,28:1884053,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783137.mp4
+A Última Refeição 4K	dub=22:405258,26:405258,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3085585.mp4
+A Última Ressaca do Ano (2016)	dub=22:45078,26:45078,30:12803,28:1808073,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775416.mp4
+A Última Semana de Jesus 4K	dub=22:406114,26:406114,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3085586.mp4
 A Última Sessão de Cinema (1971)	dub=28:2424784
-A Última Sessão de Freud 4K (2023)	dub=22:265887,26:265887,30:54343,28:1854022
-A Última Vanguarda (2024)	dub=28:2431606
+A Última Sessão de Freud (2023)	dub=22:265888,22:265886,26:265888,26:265886,30:23296,30:62856,28:1812493,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777881.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786698.mp4	leg=28:1829458
+A Última Sessão de Freud 4K (2023)	dub=22:265887,26:265887,30:54343,28:1854022,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784919.mp4
+A Última Showgirl (2024)	dub=22:314981,22:314980,26:314981,26:314980,30:23283,30:62861,28:1812298,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777785.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786726.mp4	leg=28:1845197
+A Última Tentação de Cristo (1988)	dub=22:348138,22:348137,26:348138,26:348137,30:23306,30:62866,28:1812847,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777938.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786757.mp4	leg=28:1836547
+A Última Transmissão	dub=http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3620863.mp4
+A Última Vanguarda (2024)	dub=28:2431606,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3621541.mp4
+A Última Viagem (2019)	dub=22:145925,22:145924,26:145925,26:145924,30:12807,30:62871,28:1807880,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2775431.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786785.mp4	leg=28:1847311
+A Última Vingança (2024)	dub=22:302707,22:302704,26:302707,26:302704,30:43764,30:62876,28:1878762,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782644.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786812.mp4	leg=28:1835114
+A Última Vítima (2022)	dub=22:169754,26:169754,30:1827,28:1859734,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802936.mp4
+A Única Saída	dub=22:380371,26:380371,30:289934,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796845.mp4
+A Única Sobrevivente (2022)	dub=22:338669,22:338668,26:338669,26:338668,30:23310,30:62881,28:1826244,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777964.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786840.mp4	leg=28:1836027
+Água na Boca (2025)	dub=22:341762,26:341762,30:39651,28:1872196,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781793.mp4
+Águas Profundas (2022)	dub=22:155505,22:155486,26:155505,26:155486,30:33307,30:96455,28:1884431,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780162.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794013.mp4	leg=28:1848787
+Águas que Corroem (2019)	dub=22:348786,22:348785,26:348786,26:348785,30:46485,30:96460,28:1858620,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782914.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794044.mp4	leg=28:1836683
+Águas Rasas (2016)	dub=22:347106,22:347105,26:347106,26:347105,30:52759,30:96471,28:1871826,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784653.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794098.mp4	leg=28:1840922
 Águas Traiçoeiras (1951)	dub=28:2425866
-#AMFAD: All My Friends Are Dead (2024)	dub=22:363454,22:363453,26:363454,26:363453,30:53550,30:59440,28:1869033	leg=28:1839783
+Águia Dourada: Forças Especiais (2023)	dub=22:304593,22:304592,26:304593,26:304592,30:8282,30:96498,28:1858374,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794148.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804988.mp4	leg=28:1830749
+Águia e Jaguar: Os Guerreiros Lendários (2022)	dub=22:239975,22:239974,26:239975,26:239974,30:11851,30:96476,28:1823550,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774664.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794124.mp4	leg=28:1846471
+Águia na Cabeça	dub=http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3619759.mp4
+Àkàrà: No Fogo da Intolerância (2020)	dub=22:196326,26:196326,28:1866332
+Álbum de Família (2013)	dub=22:164032,26:164032,30:21009,28:1810561,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777372.mp4
+Álibi.com (2017)	dub=22:258429,26:258429,30:21014,28:1863166,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777030.mp4
+#AMFAD: All My Friends Are Dead (2024)	dub=22:363454,22:363453,26:363454,26:363453,30:53550,30:59440,28:1869033,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784792.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785973.mp4	leg=28:1839783
+Ângela: O Anjo da Morte (2021)	dub=22:227018,22:227011,26:227018,26:227011,30:21020,30:96493,28:1808085,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777055.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794233.mp4	leg=28:1843569
+Ánimas (2018)	dub=22:377218,22:377217,26:377218,26:377217,30:254281,30:254289,28:2325250,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795693.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795934.mp4	leg=28:2323649
+Área 51 (2015)	dub=22:403779,26:403779,28:2387349,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805901.mp4
+Área 51: Arquivos Secretos (2014)	dub=22:348790,22:348789,26:348790,26:348789,30:96465,28:1864687,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794071.mp4	leg=28:1836686
+Árido Movie	dub=22:400039,26:400039,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802390.mp4
 Árido Movie (2005) (2005)	dub=28:2387361
+Ártico (2018)	dub=22:33570,26:33570,30:33315,28:1827235,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780220.mp4
+Ártico Ameaçado (2020)	dub=22:106815,26:106815,28:1866457
+Árva	dub=22:384175,26:384175,30:307318,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799610.mp4
+Árvores da Paz (2021)	dub=22:161994,22:161993,26:161994,26:161993,30:34849,28:1811983,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780599.mp4
+Árvores e Outras Ramificações (2023)	dub=22:246169,26:246169,30:96482,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794178.mp4	leg=28:1841662
+As 4 Filhas de Olfa (2023)	dub=22:258311,26:258311,30:64725,28:1867571,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2787386.mp4	leg=28:1832920
 As 7 Faces do Dr Lao (1964)	dub=28:1891380
-#ComVocê: Volume: 1 (2021)	dub=22:164235,22:164234,26:164235,26:164234,30:12129,30:59445,28:1809694	leg=28:1847685
-#ComVocê: Volume 2 (2021)	dub=22:169167,22:169166,26:169167,26:169166,30:22029,30:59451,28:1807912	leg=28:1829375
-(des)conhecidos	dub=18:1141544
-(Des)controle (2026)	dub=22:373372,26:373372,30:251712,30:254678,28:2361572
-(Des)encontro Perfeito (2015)	dub=18:332340
-É Assim Que Acaba 4K (2024)	dub=22:287010,26:287010,30:59425,28:1852931
-...E Frankenstein Criou a Mulher	dub=18:3104
+As Órfãs da Rainha (2023)	dub=22:341765,26:341765,30:37742,28:1875658,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781079.mp4
+Às Vezes Eles Voltam (1991)	dub=22:309899,26:309899,30:52754,28:1821541,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784624.mp4
+Às Vezes Quero Sumir (2023)	dub=22:282073,26:282073,30:96445,28:1819925,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2793972.mp4	leg=28:1846934
+#ComVocê: Volume: 1 (2021)	dub=22:164235,22:164234,26:164235,26:164234,30:12129,30:59445,28:1809694,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774976.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786000.mp4	leg=28:1847685
+#ComVocê: Volume 2 (2021)	dub=22:169167,22:169166,26:169167,26:169166,30:22029,30:59451,28:1807912,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777468.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786032.mp4	leg=28:1829375
+(Des)controle (2026)	dub=22:373372,26:373372,30:251712,30:254678,28:2361572,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795313.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796280.mp4
+¡Despertar! (2018)	dub=28:2403264
+É Amor? (2022)	dub=22:358135,22:358134,26:358135,26:358134,30:1334,30:301287,28:1817809,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796064.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2797056.mp4	leg=28:1839079
+É Apenas uma Fase, Amor (2021)	dub=22:181434,22:181410,26:181434,26:181410,28:1817187	leg=28:1847719
+É Assim Que Acaba (2024)	dub=22:287011,22:287009,26:287011,26:287009,30:43416,30:96488,28:1816344,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782183.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794205.mp4	leg=28:1834956
+É Assim Que Acaba 4K (2024)	dub=22:287010,26:287010,30:59425,28:1852931,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785868.mp4
+É Como Se Ninguém Me Entendesse (2017)	dub=22:212946,22:212945,26:212946,26:212945,30:33312,30:96509,28:1812452,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780190.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794293.mp4	leg=28:1845115
+É Culpa da Alegria (2019)	dub=22:210391,22:210386,26:210391,26:210386,30:21026,30:96504,28:1816737,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777101.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794263.mp4	leg=28:1834894
+É de Chuá! (1958)	dub=22:341790,26:341790,30:21022,28:1887904,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777078.mp4
+É Doce! (2019)	dub=22:104127,26:104127,30:11838,28:1822556,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774565.mp4
+É Hora de Passar o Natal em Casa (2021)	dub=22:185254,22:185244,26:185254,26:185244,30:40496,30:96514,28:1820162,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781916.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794325.mp4	leg=28:1829506
+É Hora de Viajar! (2013)	dub=22:320885,22:320884,26:320885,26:320884,30:11856,30:96520,28:1861401,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774698.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794357.mp4	leg=28:1831017
+É Hora do Show (2002)	dub=22:144055,26:144055,30:8278,28:1860040,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804780.mp4
 É Mágica, Charlie Brown (1981)	dub=22:323976,22:323975,26:323976,26:323975,28:1820668	leg=28:1837330
+É Natal de Novo (2022)	dub=22:371658,22:371657,26:371658,26:371657,30:250508,30:250514,28:2053344,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794943.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795351.mp4	leg=28:2053246
 É Natal de novo, Charlie Brown (1992)	dub=22:355717,22:355716,26:355717,26:355716,28:1823289	leg=28:1838834
-...E o Bravo Ficou Só (1967)	dub=18:1676,20:218873,22:91413,26:91413,30:34996,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780538.mp4,28:1890444
+É Noite na América (2022)	dub=22:196292,26:196292,28:1866538
+É o Bicho! (2017)	dub=22:68443,26:68443,30:11860,28:1863339,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774732.mp4
+...E o Bravo Ficou Só (1967)	dub=22:91413,26:91413,30:34996,28:1890444,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780538.mp4
 É o Complexo! (2025) (2026)	dub=28:2387763
 É o Dia da Árvore, Charlie Brown (1976)	dub=22:324006,22:324005,26:324006,26:324005,28:1820581	leg=28:1845026
-...E o Vento Levou (1939)	dub=18:770,20:91300,22:382977,22:382976,26:382977,26:382976,30:25546,30:301082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778486.mp4,28:1890030	leg=30:301082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796983.mp4
+...E o Vento Levou (1939)	dub=22:382977,22:382976,26:382977,26:382976,30:25546,30:301082,28:1890030,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2778486.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796983.mp4
+É Para o Seu Próprio Bem (2020)	dub=22:128871,22:128626,26:128871,26:128626,30:21030,28:1807635,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777121.mp4
+É Preciso Acreditar	dub=22:344524,22:344523,26:344524,26:344523,30:33322,30:96525,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780284.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794001.mp4
+É Preciso um Vilarejo… (2026)	dub=22:372360,22:372359,26:372360,26:372359,30:250639,30:250647,28:2384936,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795003.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795960.mp4	leg=28:2384936
+É Proibido Amar (2021)	dub=22:133803,22:133802,26:133803,26:133802,30:8280,30:96531,28:1885299,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794179.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804964.mp4	leg=28:1847489
+É Proibido Fumar (2009)	dub=22:378672,26:378672,30:255479,28:2325775,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796538.mp4
+É Quase Verdade (2026)	dub=22:373375,26:373375,30:251719,30:254861,28:2361578,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795092.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796110.mp4
+É Rocha e Rio, Negro Leo (2020)	dub=22:284521,26:284521,28:1866615
+É Tempo de Amar (2021)	dub=22:400634,22:286354,26:400634,26:286354,30:43426,30:96536,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782221.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794206.mp4	leg=28:2387940
 É Tempo de Amar (2021) (2021)	dub=28:2387055
 É Um Valentão, Charlie Brown (2006)	dub=22:324023,22:324022,26:324023,26:324022,28:1820550	leg=28:1850044
-#eagoraoque (2020)	dub=22:270560,26:270560,30:37469,28:1866293
-222 - Encontro Marcado	dub=18:269795,22:382447,22:382446,26:382447,26:382446,30:35365,30:33871,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780875.mp4	leg=30:59752,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786099.mp4
+#eagoraoque (2020)	dub=22:270560,26:270560,30:37469,28:1866293,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780989.mp4
+Éden (2025)	dub=22:349755,22:349754,26:349755,26:349754,30:46488,30:70890,28:1873023,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783108.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2788595.mp4	leg=28:1827851
+Éden - O Mundo de Eva (2020)	dub=22:147446,22:147438,26:147446,26:147438,30:33317,30:96547,28:1812455,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780252.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794314.mp4	leg=28:1831665
 仮面ライダーガッチャード GRADUATIONS (2025)	leg=28:2384415
-2 - Harry Potter E A Camera Secreta	dub=30:53830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784632.mp4
-5 - Harry Potter E A Ordem Da Fenix	dub=22:82536,26:82536,30:53864,30:33959,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784713.mp4
-1 - Harry Potter E A Pedra Filosofal	dub=22:252734,22:82520,26:252734,26:82520,30:53795,30:33969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784753.mp4
-7 - Harry Potter e as Reliquias da Morte - Parte 1	dub=18:12444,22:82544,26:82544,30:53872,30:33964,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784969.mp4
-8 - Harry Potter e as Reliquias da Morte - Parte 2	dub=22:82548,26:82548,30:53909,30:33975,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784638.mp4
-4 - Harry Potter E O Calice De Fogo	dub=22:252735,22:82532,26:252735,26:82532,30:53845,30:33972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784741.mp4
-6 - Harry Potter E O Enigma Do Principe	dub=22:82540,26:82540,30:53858,30:33979,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784791.mp4
-3 - Harry Potter E O Prisioneiro De Azkaban	dub=22:82528,26:82528,30:53837,30:33988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784659.mp4
 İkimizin Yerine (2016)	dub=28:2405599
-(In) Seguros	dub=18:706857,22:130225,22:130219,26:130225,26:130219,30:46545,30:59484,28:1873272	leg=28:1834622
+(In) Seguros (2019)	dub=22:130225,22:130219,26:130225,26:130219,30:46545,30:59484,28:1873272,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783438.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785788.mp4	leg=28:1834622
 Índia, a Filha do Sol (1982)	dub=22:390267,26:390267,28:2344258
+Íntimo & Pessoal	dub=22:394568,22:394567,26:394568,26:394567,30:313924,30:313962,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801151.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801271.mp4
 Íntimo & Pessoal (1996) (1996)	dub=28:2387346
-(MAD)² (2025)	dub=22:324554,26:324554,30:59498	leg=28:1837239
-#Manhole - Desvio Fatal (2023)	dub=22:354146,26:354146,30:59479	leg=28:1838675
+(MAD)² (2025)	dub=22:324554,26:324554,30:59498,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785918.mp4	leg=28:1837239
+#Manhole - Desvio Fatal (2023)	dub=22:354146,26:354146,30:59479,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785754.mp4	leg=28:1838675
+#Natal (2022)	dub=22:292274,22:292273,26:292274,26:292273,30:39666,30:53152,28:1820708,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781513.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784492.mp4	leg=28:1835912
+#ninfabebê	dub=http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3619616.mp4
 #ninfabebe (2016) (2016)	dub=28:2387267
-#NUDES (2018)	dub=22:42508,26:42508,30:12134,28:1818987
-2019 - O Ano da Extinção (2009)	dub=18:19901,20:2896,30:33338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779945.mp4	leg=30:309817,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800037.mp4
-35 - O Assalto ao Poder	dub=18:404958
--O Ato Final-	dub=22:354024,26:354024,30:59976	leg=30:59976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786141.mp4,28:1838368
+#NUDES (2018)	dub=22:42508,26:42508,30:12134,28:1818987,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774993.mp4
+O 12 Homem (2017)	dub=22:22490,26:22490,30:28479,28:1889098,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2778908.mp4
+O 13º Aniversário (1999)	dub=22:372766,22:372765,26:372766,26:372765,30:251204,30:251230,28:2054274,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795118.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795181.mp4	leg=28:2054291
+O 13 Guerreiro (1999)	dub=22:165173,26:165173,30:5327,28:1876076,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804247.mp4
+Ó 2	dub=30:39647,30:96580,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781766.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794486.mp4
+O 3º Andar: Terror na Rua Malasana (2020)	dub=22:94172,26:94172,30:50083,28:1870260,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783992.mp4
+O Álbum de Memórias (2014)	dub=22:31450,26:31450,30:42509,28:1821780,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782215.mp4
+-O Ato Final- (2024)	dub=22:354024,26:354024,30:59976,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786141.mp4	leg=28:1838368
+O Ébrio	dub=22:384232,26:384232,30:307336,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799700.mp4
 O Ébrio (1946) (1946)	dub=28:2387843
-666 - O Filho do Mal	dub=18:42289
-211 - O Grande Assalto (2018)	dub=18:500919,20:1876,30:1462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803194.mp4,28:2424795,28:1880221
-“O Morro dos Ventos Uivantes” 4K (2026)	dub=22:372425,26:372425,30:250916,28:2385175
-O Último Duelo 4K (2021)	dub=22:142042,26:142042,30:57770,28:1854408
+O Índio Cor de Rosa Contra a Fera Invisível: A Peleja de Noel Nutels (2020)	dub=22:241304,26:241304,28:1864166
+“O Morro dos Ventos Uivantes” (2026)	dub=22:371685,22:371684,26:371685,26:371684,30:29362,30:250507,28:2384933,28:1819005,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779196.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794910.mp4	leg=28:2384933
+“O Morro dos Ventos Uivantes” 4K (2026)	dub=22:372425,26:372425,30:250916,28:2385175,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795154.mp4
+O Ódio (1995)	dub=22:111596,26:111596,30:30006,28:1812149,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779257.mp4
+O Ônibus Perdido (2025)	dub=22:346949,22:346948,26:346949,26:346948,30:30011,30:84349,28:1875652,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779276.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791603.mp4	leg=28:1841007
+O Órfão (2019)	dub=22:345091,22:305218,26:345091,26:305218,30:30002,30:84344,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779240.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791571.mp4	leg=28:1849623
+Ó Paí, Ó 2 (2023)	dub=22:250666,22:250665,26:250666,26:250665,28:1809640	leg=28:1842992
+Ó Pai, Ó (2007)	dub=22:161959,22:102563,26:161959,26:102563,28:1887830
+O Último Acordo (2023)	dub=22:325038,22:325037,26:325038,26:325037,30:21745,30:84360,28:1859524,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777387.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791697.mp4	leg=28:1850760
+O Último Adeus	dub=30:84355,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791634.mp4
+O Último Americano Virgem (1982)	dub=22:371927,26:371927,30:250809,28:2053219,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795087.mp4
+O Último Amor de Casanova (2019)	dub=22:37896,26:37896,30:30013,28:1816869,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779297.mp4
+O último Andar	dub=22:408347,26:408347,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3618398.mp4
+O Último Animal (2023)	dub=22:356857,26:356857,30:953,28:1891496,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796101.mp4
+O Último Apito (2019)	dub=22:358897,22:358896,26:358897,26:358896,30:52930,30:84359,28:1862117,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784491.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791668.mp4	leg=28:1839264
+O Último Assalto - 2017	dub=22:22532,22:20168,26:22532,26:20168,30:6146,28:1861028,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804242.mp4
+O Último Ataque de Hitler (2020)	dub=22:171361,22:171359,26:171361,26:171359,30:37082,30:84366,28:1889194,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781058.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791306.mp4	leg=28:1841576
+O Último Azul (2025)	dub=22:363187,22:359075,26:363187,26:359075,30:949,28:1882947,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795745.mp4
+O Último Batedor de Carteiras	dub=http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3620870.mp4
+O Último Beijo (2001)	dub=22:185318,22:185315,26:185318,26:185315,30:30016,30:84373,28:2387585,28:1816716,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779317.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791365.mp4	leg=28:1829873
+O Último Boy Scout: O Jogo da Vingança (1991)	dub=22:183752,26:183752,30:6159,28:1860158,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804349.mp4
+O Último Capítulo (2016)	dub=22:358107,22:358106,26:358107,26:358106,30:50982,30:84371,28:1884705,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784087.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791334.mp4	leg=28:1838971
+O Último Caso do Sr. Monk (2023)	dub=22:246434,22:242186,26:246434,26:242186,30:45468,30:84384,28:1821431,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782708.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791450.mp4	leg=28:1831134
+O Último Cine Drive-in (2014)	dub=22:336852,26:336852,30:30021,28:1807641,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779339.mp4
+O Último Combate (2024)	dub=22:324850,22:324849,26:324850,26:324849,30:6167,30:84378,28:1857897,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791396.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804415.mp4	leg=28:1830454
+O Último Conquistador (2026)	dub=22:375095,22:375094,26:375095,26:375094,30:253627,30:253639,28:2056112,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795206.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795648.mp4	leg=28:2056112
+O Último Cruzeiro (2021)	dub=22:208211,22:208210,26:208211,26:208210,30:84389,28:1865886,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791470.mp4	leg=28:1828178
+O Último Desejo de Sardar (2021)	dub=22:107001,26:107001,30:18123,28:1862669,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2776313.mp4
+O Último Destino (2019)	dub=22:370917,22:370916,26:370917,26:370916,30:50963,30:84383,28:1859443,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783988.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791426.mp4	leg=28:1842618
+O Último dos Moicanos (1992)	dub=22:76703,26:76703,30:6171,28:1889794,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804447.mp4
+O Último Dragão (1985)	dub=22:382424,22:382423,26:382424,26:382423,30:34447,30:84394,28:1888748,28:1856337,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780331.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791490.mp4	leg=28:2330545,28:1843917
+O Último Duelo (2021)	dub=22:398536,22:398535,26:398536,26:398535,30:6163,30:84401,28:2387043,28:1891285,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791547.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804383.mp4	leg=28:2386685,28:1844497
+O Último Duelo 4K (2021)	dub=22:142042,26:142042,30:57770,28:1854408,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785441.mp4
 O Último Encontro (2013)	dub=28:2334346
+O Último Exorcismo (2010)	dub=22:347296,22:347295,26:347296,26:347295,30:50987,30:84398,28:1884972,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784116.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791512.mp4	leg=28:1841430
+O Último Exorcismo: Parte II (2013)	dub=22:355746,22:355745,26:355746,26:355745,30:50977,30:84406,28:1868864,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784054.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791580.mp4	leg=28:1838846
 O Último Êxtase (1973)	dub=28:2424769
-O Último Gigante 4K	dub=22:391565,26:391565,30:311326
+O Último Garoto da Terra (2024)	dub=22:294132,22:294131,26:294132,26:294131,30:36286,30:84412,28:1825728,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780791.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791642.mp4
+O Último Gigante (2026)	dub=22:372364,22:372363,26:372364,26:372363,30:250637,30:250646,28:2053572,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794949.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795887.mp4	leg=28:2053572
+O Último Gigante 4K	dub=22:391565,26:391565,30:311326,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800678.mp4
 O Último Gigante 4K (2026) (2026)	dub=28:2387698
+O Último Golpe (2006)	dub=22:362867,22:362866,26:362867,26:362866,30:53498,30:84417,28:2337710,28:1826096,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791612.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804902.mp4	leg=28:1839651
 O Último Guerreiro - 0	dub=28:2387890
-O Último Nascer do Sol 4K	dub=22:394284,26:394284,30:313701
+O Último Guerreiro (1975)	dub=22:122881,26:122881,30:36281,28:1883045,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780767.mp4
+O Último Guerreiro das Estrelas (1984)	dub=28:2394166
+O Último Guerrilheiro (2021)	dub=22:403983,22:403982,26:403983,26:403982,28:2399742,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2806377.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2806406.mp4
+O Último Herege (2022)	dub=22:374311,22:374310,26:374311,26:374310,30:249232,30:249277,28:1872588,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794791.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794815.mp4	leg=28:1839230
+O Último Herói (2019)	dub=22:187569,22:187568,26:187569,26:187568,30:6176,30:84424,28:1878786,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791702.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803983.mp4	leg=28:1848480
+O Último Homem (2018)	dub=22:34765,26:34765,30:35149,28:1891117,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780436.mp4
+O Último Jogo (2021)	dub=22:158956,22:158955,26:158956,26:158955,30:18127,30:84419,28:1808137,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2776337.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791674.mp4	leg=28:1833868
+O Último Lutador (2023)	dub=22:343976,22:343975,26:343976,26:343975,30:6179,30:84429,28:1857865,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791319.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804012.mp4	leg=28:1828296
+O Último Matador (1996)	dub=22:378693,22:378692,26:378693,26:378692,30:6105,30:255461,28:1891006,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796415.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804394.mp4	leg=28:2325799
+O Último Mercenário (2021)	dub=22:117080,22:115505,26:117080,26:115505,30:6183,30:84431,28:1859468,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791349.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804041.mp4	leg=28:1847771
+O Último Mergulho (2024)	dub=22:327568,22:327567,26:327568,26:327567,30:50996,30:84447,28:1872201,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784169.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791456.mp4	leg=28:1850300
+O Último Moicano	dub=22:400895,26:400895,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802535.mp4
+O Último Mundo dos Canibais (1977)	dub=28:2424742
+O Último Nascer do Sol	dub=22:394227,22:394226,26:394227,26:394226,30:313380,30:313408,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800937.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800971.mp4
+O Último Nascer do Sol 4K	dub=22:394284,26:394284,30:313701,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801046.mp4
 O Último Nascer do Sol 4K (2026) (2026)	dub=28:2386981
-O Último Pedido 4K	dub=22:406331,26:406331
-O Último Reino: Sete Reis Devem Morrer 4K (2023)	dub=22:194885,26:194885,30:57777,28:1854050
-O Último Respiro 4K (2025)	dub=22:324695,26:324695,30:57783,28:1852631
-O Último Tiro Certo 4K	dub=22:398705,26:398705
+O Último Navio Negreiro (2022)	dub=22:209528,22:209527,26:209528,26:209527,30:84436,28:1875211,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791389.mp4	leg=28:1849135
+O Último Paciente (2022)	dub=22:276023,22:276022,26:276023,26:276022,30:45473,30:84441,28:1876900,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782736.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791427.mp4	leg=28:1832643
+O Último Papa	dub=22:255107,26:255107
+O Último Paraíso (2021)	dub=22:94217,26:94217,30:30026,28:1819452,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779361.mp4
+O Último Pedido (2026)	dub=28:2419589
+O Último Pedido 4K	dub=22:406331,26:406331,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/3085643.mp4
+O Último Portal (1999)	dub=22:265625,26:265625,30:51006,28:1884025,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784223.mp4
+O Último Refúgio (2018)	dub=22:370436,22:370435,26:370436,26:370435,30:36276,30:84453,28:1881807,28:1872207,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780739.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791477.mp4	leg=28:1830478,28:1830106
+O Último Rei da Escócia (2006)	dub=22:350937,26:350937,30:30040,28:1813068,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779440.mp4
+O Último Reino Sete Reis Devem Morrer	dub=22:192096,22:192095,26:192096,26:192095,30:6187,30:84458,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791498.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804071.mp4
+O Último Reino: Sete Reis Devem Morrer 4K (2023)	dub=22:194885,26:194885,30:57777,28:1854050,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785469.mp4
+O Último Resgate (2020)	dub=22:95981,26:95981,30:6191,28:1890066,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804101.mp4
+O Último Respiro (2025)	dub=22:324558,22:324557,26:324558,26:324557,30:30030,30:84465,28:1871335,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779388.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791556.mp4	leg=28:1834953
+O Último Respiro 4K (2025)	dub=22:324695,26:324695,30:57783,28:1852631,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785529.mp4
+O Último Ritual (2021)	dub=22:407681,22:407680,26:407681,26:407680,30:51020,30:84461,28:1869777,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784306.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791522.mp4	leg=28:1841528
+O Último Rodeio (2025)	dub=22:335231,22:335230,26:335231,26:335230,30:30035,30:84467,28:1813750,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779415.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791588.mp4	leg=28:1846351
+O Último Ronin (2024)	dub=28:2343133
+O Último Sacramento (2014)	dub=22:380483,22:380482,26:380483,26:380482,30:290779,30:290816,28:2328627,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796743.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796904.mp4	leg=28:2328529
+O Último Sacrifício (2024)	dub=22:291888,22:291887,26:291888,26:291887,30:6195,30:84472,28:1856386,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791618.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804130.mp4	leg=28:1830779
+O Último Selvagem (1992)	dub=22:138890,26:138890,30:35158,28:1891036,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780491.mp4
+O Último Sharknado: Já Estava na Hora (2018)	dub=22:33554,26:33554,30:34465,28:1820487,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780440.mp4
+O Último Sol (2021)	dub=22:259342,22:259341,26:259342,26:259341,30:30045,30:84477,28:1859504,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779469.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791648.mp4	leg=28:1848398
+O Último Suspeito (2002)	dub=22:131017,26:131017,30:30049,28:1885823,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779496.mp4
+O Último Suspiro (2018)	dub=22:128524,26:128524,30:30055,28:1882474,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779245.mp4
+O Último Tiro Certo 4K	dub=22:398705,26:398705,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801797.mp4
 O Último Tiro Certo 4K (2026) (2026)	dub=28:2386829
 O Último Trem (1973) (1973)	dub=28:2388072
-O Último Vagão 4K (2023)	dub=22:219925,26:219925,30:57779,28:1851324
-Órfã 2: A Origem 4K (2022)	dub=22:179806,26:179806,30:59435,28:1851153
-Os (Quase) Ídolos da Bahía Colorada (2023)	dub=22:203314,22:203313,26:203314,26:203313,30:18186,30:85004,28:1887042	leg=28:1828947
-Os (Quase) Ídolos da Bahía Colorada 4K	dub=22:392672,26:392672,30:312039
+O Último Trem (2008)	dub=22:203500,26:203500,30:50991,28:1857200,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784143.mp4
+O Último Trem pro Natal (2021)	dub=22:166234,22:166231,26:166234,26:166231,30:34456,30:84483,28:1855001,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780388.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791708.mp4	leg=28:1832650
+O Último Turno (2020)	dub=22:90759,26:90759,30:18118,28:1810407,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2776290.mp4
+O Último Vagão (2023)	dub=22:196709,22:196708,26:196709,26:196708,30:30052,30:84478,28:1861110,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779215.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791679.mp4	leg=28:1835136
+O Último Vagão 4K (2023)	dub=22:219925,26:219925,30:57779,28:1851324,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785500.mp4
+O Último Vermeer (2020)	dub=22:128588,22:128587,26:128588,26:128587,30:30059,30:84490,28:1875839,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779267.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791324.mp4	leg=28:1829941
+O Último Viking (2018)	dub=22:41616,26:41616,30:6198,28:1875966,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804162.mp4
+O Último Voo (2004)	dub=22:380485,22:380484,26:380485,26:380484,30:290720,30:290780,28:2328613,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796766.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805142.mp4	leg=28:2328567
+O 'W' da Questão (2021)	dub=22:134010,22:133987,26:134010,26:133987,30:28483,30:80899,28:1877208,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2778934.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2790792.mp4	leg=28:1844728
+Óleo de Sarah (2025)	dub=22:354963,26:354963,30:96542,28:1816050,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794283.mp4	leg=28:1838615
+Öngörü	dub=22:394472,26:394472,30:313963,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801182.mp4
+Ônibus 174 (2002)	dub=22:355749,26:355749,30:39656,28:1865060,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781456.mp4
+Ópera! Canção para um eclipse	dub=22:400326,26:400326,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2802165.mp4
+Órfã 2: A Origem (2022)	dub=22:178549,22:171389,26:178549,26:171389,30:52763,30:96553,28:1867729,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784676.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794346.mp4	leg=28:1847784
+Órfã 2: A Origem 4K (2022)	dub=22:179806,26:179806,30:59435,28:1851153,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785939.mp4
+Os 12 Macacos (1995)	dub=22:100428,26:100428,30:34475,28:1880609,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780530.mp4
+Os 13 Pecados (2014)	dub=22:257370,26:257370,30:51088,28:1870360,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2784308.mp4
+Os 13 Sobreviventes da Caverna (2022)	dub=28:1867056
+Os 23: Prisioneiros no Iraque (2019)	dub=22:168545,22:168531,26:168545,26:168531,30:30175,30:85006,28:1889733,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779542.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791558.mp4	leg=28:1844813
+Os 3 Cães Mosqueteiros (2014)	dub=22:359753,22:359752,26:359753,26:359752,30:10580,30:85010,28:1825260,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774925.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791590.mp4	leg=28:1839459
+Os 3 Infernais (2019)	dub=22:353940,22:353939,26:353940,26:353939,30:51092,30:85016,28:1869917,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783971.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791633.mp4	leg=28:1838271
+Os 33 (2015)	dub=22:21111,26:21111,30:30180,28:1875385,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779328.mp4
+Os 4 Malfeitores (2022)	dub=22:182590,22:182589,26:182590,26:182589,30:6319,30:85026,28:1858440,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791691.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804353.mp4	leg=28:1828971
+Os 5 Fora da Lei (2026)	dub=30:251439,28:2360887,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804799.mp4
+Os 5 Odiados (2019)	dub=22:233486,22:233485,26:233486,26:233485,30:37101,30:85021,28:1889122,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781155.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791663.mp4	leg=28:1831573
+Os 500 Dias de Escobar (2023)	dub=22:275514,26:275514,30:85037,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791768.mp4	leg=28:1842853
+Os 6 Ridículos (2015)	dub=22:387072,22:349856,26:387072,26:349856,30:35163,28:1890829,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780526.mp4
+Os 7 de Chicago (2020)	dub=22:76701,26:76701,30:30184,28:1876137,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779350.mp4
+Os 8 Magníficos (2017)	dub=22:378694,26:378694,30:255476,28:2325821,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2796453.mp4
+Os 800 (2020)	dub=22:176802,22:176799,26:176802,26:176799,30:37111,30:85032,28:1889173,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781226.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791720.mp4	leg=28:1830334
+Os (Quase) Ídolos da Bahía Colorada (2023)	dub=22:203314,22:203313,26:203314,26:203313,30:18186,30:85004,28:1887042,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2776340.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2791526.mp4	leg=28:1828947
+Os (Quase) Ídolos da Bahía Colorada 4K	dub=22:392672,26:392672,30:312039,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801106.mp4
 Os (Quase) Ídolos da Bahía Colorada 4K (2023) (2023)	dub=28:2387525
+Os Últimos Cavaleiros (2015)	dub=22:303564,26:303564,30:6450,28:1826292,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2804114.mp4
+Os Últimos Dias de Copacabana Jack (2018)	dub=22:256342,26:256342,30:39048,28:1883767,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2781651.mp4
 Os Últimos Dias de Patton (1986)	dub=28:2420812
+Os Últimos Passos de um Homem (1995)	dub=22:138908,26:138908,30:30342,28:1815265,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2779611.mp4
+Os Últimos Românticos	dub=22:394547,22:394546,26:394547,26:394546,30:313904,30:313954,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801307.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805216.mp4
 Os Últimos Românticos (2019) (2019)	dub=28:2387040
+Óvnis: Arquivos Ultrassecretos (2019)	dub=22:253542,26:253542
+Óvnis: Missões Espaciais Ultrassecretas	dub=22:276008,26:276008
 Óvnis: Missões Espaciais Ultrassecretas (2019) (2019)	dub=28:2386989
-#PartiuFama: Cancelado no Amor (2022)	dub=22:251783,22:251782,26:251783,26:251782,30:12138,30:59461,28:1809558	leg=28:1837287
-[REC] Possuídos	dub=18:8329,28:1879157
-(Re)Nascer (2023)	dub=22:255236,22:255235,26:255236,26:255235,30:46490,30:59465,28:1881213	leg=28:1850552
-#REALITYHIGH (2017)	dub=22:30440,26:30440,30:12139,28:1808013
-1798 - Revolta dos Búzios	dub=22:399872,26:399872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802086.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802269.mp4
-#SalveRosa (2025)	dub=22:367702,22:367421,26:367702,26:367421,30:98386,30:98619,28:2367549,28:1872709	leg=28:1840505
-#SalveRosa 4K (2025)	dub=22:374341,22:373353,26:374341,26:373353,30:251506,30:253284,28:2055457
-#SeAcabó: Diário das Campeãs (2024)	dub=22:292427,22:292426,26:292427,26:292426,30:59503,28:1864124	leg=28:1847351
-#Sem_Filtro - Noite Sangrenta (2022)	dub=22:343959,22:343958,26:343959,26:343958,30:12143,30:59474,28:1820147	leg=28:1828267
-#SemSaída (2020)	dub=22:111604,26:111604,30:46500,28:1868657
-#SKYKING (2026)	dub=22:375106,26:375106,30:253657	leg=28:2056119
+Óvnis: Tecnologias Ultrassecretas (2019)	dub=22:276009,26:276009,28:1891418
+#PartiuFama: Cancelado no Amor (2022)	dub=22:251783,22:251782,26:251783,26:251782,30:12138,30:59461,28:1809558,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774579.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786094.mp4	leg=28:1837287
+(Re)Nascer (2023)	dub=22:255236,22:255235,26:255236,26:255235,30:46490,30:59465,28:1881213,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783132.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786244.mp4	leg=28:1850552
+#REALITYHIGH (2017)	dub=22:30440,26:30440,30:12139,28:1808013,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774612.mp4
+#SalveRosa (2025)	dub=22:367702,22:367421,26:367702,26:367421,30:98386,30:98619,28:2367549,28:1872709,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794248.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794347.mp4	leg=28:1840505
+#SalveRosa 4K (2025)	dub=22:374341,22:373353,26:374341,26:373353,30:251506,30:253284,28:2055457,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795250.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795362.mp4
+#SeAcabó: Diário das Campeãs (2024)	dub=22:292427,22:292426,26:292427,26:292426,30:59503,28:1864124,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785950.mp4	leg=28:1847351
+#Sem_Filtro - Noite Sangrenta (2022)	dub=22:343959,22:343958,26:343959,26:343958,30:12143,30:59474,28:1820147,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2774645.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785725.mp4	leg=28:1828267
+#SemSaída (2020)	dub=22:111604,26:111604,30:46500,28:1868657,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2783181.mp4
+#SKYKING (2026)	dub=22:375106,26:375106,30:253657,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2795550.mp4	leg=28:2056119
+The 24Th (2020)	dub=22:68466,26:68466,30:91058,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2793073.mp4	leg=28:1848915
 The 27-Hour Day (2021)	dub=28:1822147
-#UberXTáxis	dub=22:386299,26:386299,30:308402
+The 82nd Annual Golden Globe Awards (1982)	dub=22:303587,26:303587,30:91053,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2793026.mp4	leg=28:1832913
+#UberXTáxis	dub=22:386299,26:386299,30:308402,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2799925.mp4
 #UberXTáxis (2017) (2017)	dub=28:2386979
+Última Chamada para Istambul (2023)	dub=22:229154,22:229138,26:229154,26:229138,30:43421,30:96558,28:1818492,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2782203.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794377.mp4	leg=28:1848948
 Última Cidade	dub=22:150151,26:150151
+Última Noite em Boston	dub=22:398549,22:398548,26:398549,26:398548,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801867.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2801872.mp4
 Última Noite em Boston (2021) (2021)	dub=28:2387553
-Último Alvo 4K (2024)	dub=22:318601,26:318601,30:59431,28:1853093
-1968 - Um Ano Na Vida	dub=22:391051,26:391051,30:311240,30:311241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800405.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800771.mp4
-+Velozes +Furiosos (2003)	dub=18:584,20:62687,22:333578,22:99807,26:333578,26:99807,30:1372,30:59469,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803198.mp4,28:1858179	leg=30:59469,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786274.mp4,28:1843059
+Última Parada (2026)	dub=28:2361448
+Última Viagem a Vegas (2013)	dub=22:347167,22:347166,26:347167,26:347166,30:21032,30:96564,28:1810685,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2777139.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794410.mp4	leg=28:1840871
+Últimas Palavras (2020)	dub=22:320922,22:320921,26:320922,26:320921,30:36758,30:96569,28:1881101,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2780969.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794439.mp4	leg=28:1850891
+Último Alvo (2024)	dub=22:318602,22:318600,26:318602,26:318600,30:8286,30:96586,28:1883554,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794513.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805005.mp4	leg=28:1846324
+Último Alvo 4K (2024)	dub=22:318601,26:318601,30:59431,28:1853093,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2785900.mp4
+Último Suspiro	dub=22:317094,26:317094,30:96575,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794462.mp4
+Últimos Sobreviventes (2021)	dub=22:227406,22:227397,26:227406,26:227397,30:8291,30:96591,28:1873156,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794546.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2805021.mp4	leg=28:1843018
+‎Um Grande Despertar (2026)	dub=22:389309,22:389307,26:389309,26:389307,30:310538,30:310543,28:2361300,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800414.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2800556.mp4
++Velozes +Furiosos (2003)	dub=22:333578,22:99807,26:333578,26:99807,30:1372,30:59469,28:1858179,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2786274.mp4,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2803198.mp4	leg=28:1843059
+¡Viva Maestro! (2022)	dub=22:213964,26:213964,30:96408,http://feliznatalxp.live:80/movie/3llohwk4g9/kwf099q30o/2794129.mp4	leg=28:1850338

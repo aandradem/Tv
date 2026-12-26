@@ -1,14 +1,15 @@
 {
-  "data": "2026-12-25T22:00:27.236544+00:00",
-  "servidores_testados": 7,
-  "servidores_ativos": 2,
-  "servidores_caidos": 5,
+  "data": "2026-12-26T14:04:53.857635+00:00",
+  "servidores_testados": 10,
+  "servidores_ativos": 4,
+  "servidores_caidos": 6,
   "hosts_caidos": [
     "4t75eg.cloud (enioromano22)",
     "4t75eg.cloud (frc-561250)",
     "4t75eg.cloud (fernando935)",
-    "telaplay93.top:80 (LuizDavi@)",
-    "aponteiecair.lat:80 (65689527)"
+    "aponteiecair.lat:80 (65689527)",
+    "offthesun.net (Q95xJg)",
+    "telaplay93.top:80 (LuizDavi@)"
   ],
   "detalhes": [
     {
@@ -32,26 +33,44 @@
     {
       "servidor": "zzzip.lat:80 (65689527)",
       "ativo": true,
-      "ms": 367,
+      "ms": 359,
       "status": "Active"
     },
     {
       "servidor": "dbonline.tech-cdn.top:80 (ke-vin-0928392083)",
       "ativo": true,
-      "ms": 122,
+      "ms": 150,
       "status": "Active"
-    },
-    {
-      "servidor": "telaplay93.top:80 (LuizDavi@)",
-      "ativo": false,
-      "ms": 99999,
-      "status": "<urlopen error [Errno -3] Temporary failure in name resoluti"
     },
     {
       "servidor": "aponteiecair.lat:80 (65689527)",
       "ativo": false,
       "ms": 99999,
       "status": "<urlopen error timed out>"
+    },
+    {
+      "servidor": "minhamelhordns.vip:80 (65689527)",
+      "ativo": true,
+      "ms": 409,
+      "status": "Active"
+    },
+    {
+      "servidor": "encontreaquix.org (3llohwk4g9)",
+      "ativo": true,
+      "ms": 859,
+      "status": "Active"
+    },
+    {
+      "servidor": "offthesun.net (Q95xJg)",
+      "ativo": false,
+      "ms": 99999,
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "servidor": "telaplay93.top:80 (LuizDavi@)",
+      "ativo": false,
+      "ms": 99999,
+      "status": "<urlopen error [Errno -3] Temporary failure in name resoluti"
     }
   ]
 }

@@ -1,61 +1,38 @@
-คุณแฟนบ้านนอก		0	8
-エイジハラスメント		0	9
-トランスフォーマー ギャラクシーフォース		0	51
-トランスフォーマー スーパーリンク		0	38
-兰香如故·花胜秋宴		0	2
-坂本ですが？		0	11
-隐身的名字		0	13
-隠の王		0	25
-颜不由心		0	19
-가족관계증명서		0	30
-사이비 헌터		0	85
-絶愛	1989	0	2
-百日成王	2026	0	25
+चुम्बक		0	85
 007 Estrada para o Milhao		0	16
 011ZE: Nova Geração		0	20
-07 Ghost		0	25
-9-1-1	2018	0	143
-9-1-1: Lone Star	2020	0	72
-9-1-1: Nashville	2025	0	18
-1 Contra Todos	2016	0	32
+1 Contra Todos		0	32
 1% de Alguma Coisa		0	16
-1 Litro de Lágrimas		0	11
 1: Lone Star		0	72
 도깨비 10주년 여행		0	3
 100 Code		0	12
-100 Coisas para Fazer Antes de Virar Zumbi	2023	0	12
+100 Coisas para Fazer Antes de Virar Zumbi		0	12
 100 Days Wild		0	8
 100 Dias de Mentiras		0	16
-100 días para enamorarse		0	63
-100 Dias para Morar Começando do Zero		0	8
+100 Dias para Morar Comecando do Zero		0	8
 100 Humanos		0	8
-100% Lobo: A Lenda da Pedra da Lua		0	52
-100 Memórias		0	12
-100 Namoradas Que Te Amam Muuuuuito	2023	0	59
-101 Dálmatas: A Série		0	73
-22.11.63		0	10
+100 Lobo A Lenda da Pedra da Lua		0	52
+100 Memorias		0	12
+100 Namoradas Que Te Amam Muuuuuito		0	36
+101 Dálmatas: A Série		0	20
 11 de Setembro: Em Retrospectiva		0	3
-11 Tiros		0	11
-11eyes	2009	0	12
-12 12 12	2026	0	8
+11eyes		0	12
+12 12 12		0	8
 12 Monkeys		0	47
-13 Reasons Why	2017	0	49
+13 Reasons Why		0	49
 1670		0	24
-16bit Sensation: Another Layer		0	13
-18 Outra Vez	2020	0	16
-1883	2021	0	10
-1899	2022	0	8
-18if		0	7
+16bit Sensation Another Layer		0	13
+18 Outra Vez		0	16
+1883		0	10
+1899		0	8
 190: Inteligência Contra o Crime		0	8
-190: O Assassino Ligou	2025	0	7
-1923	2022	0	15
+190: O Assassino Ligou?		0	7
+1923		0	15
 1968 O Despertar		0	4
-1971: O Ano em Que a Música Mudou o Mundo	2021	0	8
+1971: O ano em que a música mudou o mundo		0	8
 1983		0	8
 1985		0	8
-1992		0	6
-1995: No Tempo dos Bad Boys	2025	0	3
-19-2		0	38
+1995 No Tempo dos Bad Boys		0	3
 2 Cachorros Bobos		0	26
 2 Dope Queens		0	8
 2 Garotas em Apuros		0	138
@@ -63,126 +40,144 @@
 20/20 Britain's Most Notorious Crime Investigations		0	3
 20 Dakika		0	11
 20000 Lguas Submarinas (2025)		0	6
-2002: Uma História Marcante		0	3
+2002 Uma Historia Marcante		0	3
 2023		0	167
 20th Century Boy and Girl		0	32
-11.22.63		0	8
 22 7		0	12
 22/7 (nanabun no nijyuuni)		0	12
 22 Kids and Counting		0	1
-220 Volts		0	71
-24 em 24: O Último Chef de Pé	2024	0	26
-24 Horas	2001	0	204
-24 Horas: O Legado		0	12
+220 Volts		0	52
+24 em 24 O Ultimo Chef de Pe		0	26
+24 Horas		0	204
 24 Horas pra Redecorar		0	37
 24 Hours in A&E		0	1
 24 Hours in Police Custody		0	1
-25 Anos de Você	2026	0	10
+25 Anos de Você		0	10
 28 Dias Assombrados		0	6
 2gether The Series		0	18
 3%		0	33
-無敵超人ザンボット3		0	48
 3% 2016		0	33
 3 Palavrinhas		0	30
-3 Tonelada$: Assalto ao Banco Central	2022	0	3
-3 Toneladas Assalto ao Banco Central		0	3
-30 Moedas	2020	0	16
+3 Tonelada$ Assalto ao Banco Central		0	3
+3 Toneladas: Assalto ao Banco Central		0	3
+30 Moedas		0	16
 30 Segundos		0	5
 32 Horas - Seddülbahir 32 Saat		0	4
 365 Days To The Wedding		0	12
 365 Repita o Ano		0	24
-38 Police Squad		0	16
-3D Kanojo: Real Girl		0	20
 3Hz		0	13
 3x Artico O Alerta do Gelo		0	3
 4 Blocks Zero		0	8
-4 Casamentos e Um Funeral		0	10
-4 Contra o Apocalipse	2019	0	31
-4 Cut Hero		1	10
-4 Elements The Water	2026	1	16
-4 Minutes		1	2
-4 Mulheres e 1 Marido		1	261
-40m		1	4
-40m²		1	4
-42 Dias de Escuridão	2022	1	6
-44 Gatos		1	52
-4Ever		1	5
-4x20: Quick Hits		1	4
-4x4 Sob Medida		1	20
-23.5		1	12
-5 → 9 De Cinco às Nove		1	10
-50 Segundos: O Caso Fernando Báez Sosa		1	3
-50 States Of Fright		1	20
-50M		1	8
-50M²		1	8
-548 Dias: Capturada por uma Seita		1	3
-56 Dias	2026	1	8
-5x Comédia	2021	1	10
-5x Machado		1	5
-60 Dias Infiltrados na Prisão		1	14
-60 Minutes		1	4
-60 Seconds		1	12
-63		1	8
-7 Chances Para...		1	20
-7 Days Of romance		1	10
-7 Seeds		1	35
-70 Up 0		1	1
-72 Animais Perigosos - America Latina		1	12
-72 Animais Perigosos: Ásia		1	12
-7Seeds		1	35
-7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!	2024	1	12
-8 Days		1	8
-8 Dias		1	8
-8 em Istambul	2020	1	12
-8 em Istambul - Bir Baskadir		1	8
-8 Regrinhas Básicas... para Namorar Minhas Filhas Adolescentes		1	52
-86		1	17
-86 EIGHTY-SIX	2021	1	23
-9 Years of You		1	9
-90 Day The Last Resort Between the Sheets		1	1
-90 Dias: De Volta Pra Pista		1	29
-90 Dias Na Cama: Tô na Caça!	2025	1	15
+4 Contra o Apocalipse		0	31
+4 Cut Hero		0	10
+4 Elements The Water (2026)		0	16
+4 Minutes		0	2
+4 Mulheres e 1 Marido		0	261
+40m		0	4
+42 Dias de Escuridão		0	6
+44 Gatos		0	52
+4Ever		0	5
+50 Segundos O Caso Fernando Báez Sosa		0	3
+50 States Of Fright		0	20
+50M		0	8
+548 Dias: Capturada por uma Seita		0	3
+56 Dias		0	8
+5x Comédia		0	10
+5x Machado		0	5
+60 Dias Infiltrados Na Prisao		0	14
+60 Minutes		0	4
+60 Seconds		0	12
+63		0	8
+7 Seeds		0	24
+70 Up 0		0	1
+7th Time Loop The Villainess Enjoys a Carefree Life Married to Her Worst Enemy		0	12
+8 Days		0	8
+8 em Istambul		0	12
+8 em Istambul - Bir Baskadir		0	8
+8 Regrinhas Basicas... para Namorar Minhas Filhas Adolescentes		0	52
+86		0	17
+9 Years of You		0	9
+90 Day The Last Resort Between the Sheets		0	1
+90 Dias De Volta Pra Pista		1	29
+90 Dias Na Cama To na Caca		1	15
 90 Dias na Cozinha		1	6
-90 Dias Para Casar	2014	1	166
-90 Dias Para Casar: A Última Chance	2023	1	36
+90 Dias Para Casar		1	166
+90 Dias Para Casar A Ultima Chance		1	36
 90 Dias para Casar Antes dos 90 Dias		1	110
-90 Dias para Casar: Do Outro Lado		1	156
+90 Dias para Casar Do Outro Lado		1	156
 90 Dias Para Casar Reino Unido		1	50
-90 Dias Para Casar: Seguindo Jorge e Anfisa	2021	1	10
-90 Dias Para Ficar Milionário		1	24
-90 Dias: Tô na Caça!	2025	1	15
-90 Minutos	2025	1	10
-900 Dias Sem Anabel	2024	1	3
-91 Days		1	11
+90 Dias Para Casar: Seguindo Jorge e Anfisa		1	10
+90 Dias Para Ficar Milionario		1	24
+90 Dias To na Caca		1	15
+90 Minutos		1	10
+900 Dias Sem Anabel		1	3
 911 Nashville		1	20
 99 9 Advogado Criminal		1	20
 999: On the Front Line		1	1
 999: What Happened Next		1	2
 9mm: São Paulo		1	20
+A Árvore Familiar dos Croods		1	52
 À Beira de um Desastre		1	6
+À Beira do Caos		1	12
+À Beira do Precipício		1	6
 À Espera de Perséfone		1	4
+(A)mar		1	15
+À Minha Ladra Querida		1	16
+À Procura do Amor		1	3
+À Prova de Risco		1	6
+À Prova de Tudo		1	69
+À Sombra do Poder (2026)		1	18
+À Tona		1	8
+A Última Coisa Que Ele Me Falou		1	15
+A Última Onda		1	6
 A Última Rodada: Um Assassino Serial na NY Queer		1	4
+Água Viva		1	159
+Águas do Norte		1	6
 Álbuns de Fadas (2020)		1	48
-#Amor	2026	1	10
+As 24 Personalidades de Billy Milligan		1	4
+As 7 Vidas de Lea		1	7
+As 93 Vitimas de Samuel Little		1	2
+As Últimas Horas do Titanic		1	4
 #blackAF		1	8
-(Des)encanto	2018	1	70
-(fdp)		1	13
+(Des)encanto		1	50
+É Amor ou Falsidade?		1	8
+É o Amor: Família Camargo		1	5
+É Ouro! O Brilho do Brasil em Tóquio		1	8
+É Sério Que Eu Sou o Mais Forte?		1	12
+Élite Historias Breves: Samuel Omar		1	3
+Éramos Seis		1	154
+Êta Mundo Bom		1	100
 大空港～GATE24～		1	1
-.hack		1	39
+﻿Happy End: Por Trás da Webcam		1	8
 #I'm Looking for a Zombie (2026)		1	1
 Ícone Fashion: A Queda da Von Dutch		1	3
 İnci Taneleri		1	10
-2020 - Japão Submerso	2020	1	10
-＜JUNG KOOK: I AM STILL＞ THE ORIGINAL		1	3
-100-man no Inochi no Ue ni Ore wa Tatte Iru		1	24
-100-man No Inochi No Ue Ni Ore Wa Tatteiru		1	24
+O Ônibus Mágico Decola Novamente		1	26
+O Último Cara da Terra		1	67
+O Último Grande Peixe		1	8
+O Último Juramento		1	9
+O Último Navio		1	56
+O Último Ônibus do Mundo		1	10
 O Último Verão - Son Yas		1	80
 Ônus da Prova		1	21
+Ōoku: Por Dentro do Castelo		1	10
+Órfãos da Terra		1	154
+Os 100		1	100
+Os 12 Signos de Valentina		1	8
+Os 13 Fantasmas do Scooby Doo		1	13
+Os 20 dias de Lazaro		1	6
 Os 24 Estratagemas de Changan		1	28
+Os 3 Lá Embaixo: Contos da Arcadia		1	26
+Os 39		1	6
+Os 4 Elementos da Terra (2026)		1	16
 Os 43 de Ayotzinapa Crime de Estado		1	5
-Os Últimos Czares	2019	1	6
-\" Princess		1	12
+Os 4400		1	44
+Os 7 Ursos		1	10
+Os Últimos Czares		1	6
+Os Últimos Dias de Ptolemy Grey		1	6
+Óvnis: Investigação Secreta		1	14
 ヤマトよ永遠に REBEL3199		1	4
-12-sai.: Chiccha na Mune no Tokimeki		1	24
-30-sai no Hoken Taiiku		1	12
 Śleboda (2024)		1	2
+The 8 Show		1	8
+The 90s The Pagode Explosion		1	3
+'Tis Time for Torture, Princess		1	13

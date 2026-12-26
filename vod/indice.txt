@@ -30,34 +30,40 @@ base: 28 http://zzzip.lat:80/movie/65689527/29278256/
 base: 29 http://zzzip.lat:80/series/65689527/29278256/
 base: 30 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/
 base: 31 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/
-base: 32 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
-base: 33 http://telaplay93.top:80/series/LuizDavi@/fBkvnKe5Mq/
-base: 34 http://aponteiecair.lat:80/movie/65689527/29278256/
-base: 35 http://aponteiecair.lat:80/series/65689527/29278256/
-#	619	188	0
-A	5602	1613	0
-B	1447	625	0
-C	2492	1002	0
-D	1825	707	0
-E	1492	439	0
-F	1243	416	0
-G	758	402	0
-H	801	424	0
-I	703	340	0
-J	676	212	0
-K	300	262	0
-L	1049	426	0
-M	2415	1014	0
-N	1096	356	0
-O	4180	1055	0
-P	1812	623	0
-Q	405	126	0
-R	1096	464	0
-S	2222	1038	0
-T	1904	988	0
-U	1484	255	0
-V	849	285	0
-W	241	167	0
-X	52	15	0
-Y	54	108	0
-Z	124	47	0
+base: 32 http://aponteiecair.lat:80/movie/65689527/29278256/
+base: 33 http://aponteiecair.lat:80/series/65689527/29278256/
+base: 34 http://minhamelhordns.vip:80/movie/65689527/29278256/
+base: 35 http://minhamelhordns.vip:80/series/65689527/29278256/
+base: 36 http://encontreaquix.org/movie/3llohwk4g9/kwf099q30o/
+base: 37 http://encontreaquix.org/series/3llohwk4g9/kwf099q30o/
+base: 38 http://offthesun.net/movie/Q95xJg/7gkKXe/
+base: 39 http://offthesun.net/series/Q95xJg/7gkKXe/
+base: 40 http://telaplay93.top:80/movie/LuizDavi@/fBkvnKe5Mq/
+base: 41 http://telaplay93.top:80/series/LuizDavi@/fBkvnKe5Mq/
+#	739	183	0
+A	2334	795	0
+B	1381	557	0
+C	2614	1009	0
+D	1788	652	0
+E	1472	424	0
+F	1283	445	0
+G	875	399	0
+H	851	371	0
+I	706	320	0
+J	632	199	0
+K	248	173	0
+L	1011	413	0
+M	2562	960	0
+N	1092	328	0
+O	508	240	0
+P	1938	632	0
+Q	434	130	0
+R	1174	468	0
+S	2157	922	0
+T	1330	503	0
+U	1328	233	0
+V	910	321	0
+W	217	158	0
+X	44	15	0
+Y	53	83	0
+Z	98	31	0
