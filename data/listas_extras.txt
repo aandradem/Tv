@@ -14,3 +14,7 @@ http://4t75eg.cloud/get.php?username=frc-561250&password=Yrwa1z&type=m3u_plus&ou
 http://4t75eg.cloud/get.php?username=fernando935&password=mcPT62&type=m3u_plus&output=m3u8
 http://zzzip.lat:80/get.php?username=65689527&password=29278256&type=m3u_plus&output=hls
 http://dbonline.tech-cdn.top:80/get.php?username=ke-vin-0928392083&password=PZjF6XATTZ&type=m3u_plus&output=ts
+http://aponteiecair.lat:80/get.php?username=65689527&password=29278256&type=m3u_plus&output=ts
+http://minhamelhordns.vip:80/get.php?username=65689527&password=29278256&type=m3u_plus&output=ts
+http://encontreaquix.org/get.php?username=3llohwk4g9&password=kwf099q30o&type=m3u_plus
+http://offthesun.net/get.php?username=Q95xJg&password=7gkKXe&type=m3u_plus&output=ts
