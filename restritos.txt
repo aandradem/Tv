@@ -9,13 +9,13 @@ agente: Mozilla/5.0
 canal: [+18] Playboy TV FHD
 categoria: Adulto
 logo: http://4t75eg.cloud/static/logos/canais/playboy.png
-fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72222.m3u8
-url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72222.m3u8
-qualidade: HD
-agente: Mozilla/5.0
 fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72224.m3u8
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72224.m3u8
 qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72222.m3u8
+url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72222.m3u8
+qualidade: HD
 agente: Mozilla/5.0
 fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72221.m3u8
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/72221.m3u8
@@ -28,10 +28,6 @@ agente: Mozilla/5.0
 
 canal: [+18] Sexy Hot 4K
 categoria: Adulto
-fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180157.m3u8
-url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180157.m3u8
-qualidade: 4K
-agente: Mozilla/5.0
 fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180154.m3u8
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180154.m3u8
 qualidade: HD
@@ -39,6 +35,10 @@ agente: Mozilla/5.0
 fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180153.m3u8
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180153.m3u8
 qualidade: FHD
+agente: Mozilla/5.0
+fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180157.m3u8
+url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180157.m3u8
+qualidade: 4K
 agente: Mozilla/5.0
 fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180156.m3u8
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/180156.m3u8
@@ -236,6 +236,13 @@ categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
 fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/155427.m3u8
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/155427.m3u8
+agente: Mozilla/5.0
+
+canal: [24H] [+18] Filmes Adultos [Pack 15]
+categoria: Adulto
+logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
+fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/155428.m3u8
+url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/155428.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Fuck Studies [Pack 01]
@@ -476,6 +483,13 @@ fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/225337.
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/225337.m3u8
 agente: Mozilla/5.0
 
+canal: [24H] [+18] Filmes Adultos [Pack 20]
+categoria: Adulto
+logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
+fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/225336.m3u8
+url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/225336.m3u8
+agente: Mozilla/5.0
+
 canal: [24H] [+18] Filmes Adultos [Pack 19]
 categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
@@ -488,6 +502,13 @@ categoria: Adulto
 logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
 fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/225334.m3u8
 url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/225334.m3u8
+agente: Mozilla/5.0
+
+canal: [24H] [+18] Filmes Adultos [Pack 17]
+categoria: Adulto
+logo: http://gstaticontent.com/images/22219a38e43a2a4d58d0dd34c43a14c7.jpg
+fonte: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/225333.m3u8
+url: http://dbonline.tech-cdn.top:80/live/ke-vin-0928392083/PZjF6XATTZ/225333.m3u8
 agente: Mozilla/5.0
 
 canal: [24H] [+18] Filmes Adultos [Pack 16]

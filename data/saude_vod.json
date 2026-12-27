@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-26T14:04:53.857635+00:00",
+  "data": "2026-12-27T12:48:30.715008+00:00",
   "servidores_testados": 10,
   "servidores_ativos": 4,
   "servidores_caidos": 6,
@@ -33,13 +33,13 @@
     {
       "servidor": "zzzip.lat:80 (65689527)",
       "ativo": true,
-      "ms": 359,
+      "ms": 293,
       "status": "Active"
     },
     {
       "servidor": "dbonline.tech-cdn.top:80 (ke-vin-0928392083)",
       "ativo": true,
-      "ms": 150,
+      "ms": 287,
       "status": "Active"
     },
     {
@@ -51,13 +51,13 @@
     {
       "servidor": "minhamelhordns.vip:80 (65689527)",
       "ativo": true,
-      "ms": 409,
+      "ms": 240,
       "status": "Active"
     },
     {
       "servidor": "encontreaquix.org (3llohwk4g9)",
       "ativo": true,
-      "ms": 859,
+      "ms": 328,
       "status": "Active"
     },
     {
